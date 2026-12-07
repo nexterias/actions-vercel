@@ -54,7 +54,7 @@ const http = __importStar(__webpack_require__(8611));
 const https = __importStar(__webpack_require__(5692));
 const pm = __importStar(__webpack_require__(9170));
 const tunnel = __importStar(__webpack_require__(23));
-const undici_1 = __webpack_require__(7279);
+const undici_1 = __webpack_require__(2554);
 var HttpCodes;
 (function (HttpCodes) {
     HttpCodes[HttpCodes["OK"] = 200] = "OK";
@@ -1111,32 +1111,32 @@ exports.debug = debug; // for test
 
 
 },
-7279(module, __unused_rspack_exports, __webpack_require__) {
+2554(module, __unused_rspack_exports, __webpack_require__) {
 var __rspack_unused_export;
 
 
-const Client = __webpack_require__(5194)
-const Dispatcher = __webpack_require__(2104)
-const Pool = __webpack_require__(2567)
-const BalancedPool = __webpack_require__(5148)
-const Agent = __webpack_require__(9996)
-const ProxyAgent = __webpack_require__(5629)
-const EnvHttpProxyAgent = __webpack_require__(6398)
-const RetryAgent = __webpack_require__(5283)
-const errors = __webpack_require__(1592)
-const util = __webpack_require__(479)
+const Client = __webpack_require__(2323)
+const Dispatcher = __webpack_require__(5461)
+const Pool = __webpack_require__(202)
+const BalancedPool = __webpack_require__(4659)
+const Agent = __webpack_require__(4303)
+const ProxyAgent = __webpack_require__(858)
+const EnvHttpProxyAgent = __webpack_require__(9207)
+const RetryAgent = __webpack_require__(1132)
+const errors = __webpack_require__(1309)
+const util = __webpack_require__(1166)
 const { InvalidArgumentError } = errors
-const api = __webpack_require__(7300)
-const buildConnector = __webpack_require__(1133)
-const MockClient = __webpack_require__(1496)
-const MockAgent = __webpack_require__(2838)
-const MockPool = __webpack_require__(8597)
-const mockErrors = __webpack_require__(4152)
-const RetryHandler = __webpack_require__(3975)
-const { getGlobalDispatcher, setGlobalDispatcher } = __webpack_require__(1808)
-const DecoratorHandler = __webpack_require__(5564)
-const RedirectHandler = __webpack_require__(4039)
-const createRedirectInterceptor = __webpack_require__(3697)
+const api = __webpack_require__(8229)
+const buildConnector = __webpack_require__(878)
+const MockClient = __webpack_require__(8083)
+const MockAgent = __webpack_require__(1087)
+const MockPool = __webpack_require__(7818)
+const mockErrors = __webpack_require__(9631)
+const RetryHandler = __webpack_require__(4490)
+const { getGlobalDispatcher, setGlobalDispatcher } = __webpack_require__(9507)
+const DecoratorHandler = __webpack_require__(9361)
+const RedirectHandler = __webpack_require__(4828)
+const createRedirectInterceptor = __webpack_require__(2374)
 
 Object.assign(Dispatcher.prototype, api)
 
@@ -1154,10 +1154,10 @@ __rspack_unused_export = DecoratorHandler
 __rspack_unused_export = RedirectHandler
 __rspack_unused_export = createRedirectInterceptor
 __rspack_unused_export = {
-  redirect: __webpack_require__(5231),
-  retry: __webpack_require__(3189),
-  dump: __webpack_require__(3201),
-  dns: __webpack_require__(2732)
+  redirect: __webpack_require__(5040),
+  retry: __webpack_require__(0),
+  dump: __webpack_require__(4550),
+  dns: __webpack_require__(2049)
 }
 
 __rspack_unused_export = buildConnector
@@ -1219,7 +1219,7 @@ function makeDispatcher (fn) {
 __rspack_unused_export = setGlobalDispatcher
 __rspack_unused_export = getGlobalDispatcher
 
-const fetchImpl = (__webpack_require__(5457)/* .fetch */.fetch)
+const fetchImpl = (__webpack_require__(1504)/* .fetch */.fetch)
 module.exports.hd = async function fetch (init, options = undefined) {
   try {
     return await fetchImpl(init, options)
@@ -1231,39 +1231,39 @@ module.exports.hd = async function fetch (init, options = undefined) {
     throw err
   }
 }
-/* unused reexport */ __webpack_require__(4695)/* .Headers */.Headers
-/* unused reexport */ __webpack_require__(198)/* .Response */.Response
-/* unused reexport */ __webpack_require__(9684)/* .Request */.Request
-/* unused reexport */ __webpack_require__(907)/* .FormData */.FormData
+/* unused reexport */ __webpack_require__(402)/* .Headers */.Headers
+/* unused reexport */ __webpack_require__(7289)/* .Response */.Response
+/* unused reexport */ __webpack_require__(2461)/* .Request */.Request
+/* unused reexport */ __webpack_require__(692)/* .FormData */.FormData
 __rspack_unused_export = globalThis.File ?? (__webpack_require__(4573)/* .File */.File)
-/* unused reexport */ __webpack_require__(5414)/* .FileReader */.FileReader
+/* unused reexport */ __webpack_require__(2437)/* .FileReader */.FileReader
 
-const { setGlobalOrigin, getGlobalOrigin } = __webpack_require__(4222)
+const { setGlobalOrigin, getGlobalOrigin } = __webpack_require__(6777)
 
 __rspack_unused_export = setGlobalOrigin
 __rspack_unused_export = getGlobalOrigin
 
-const { CacheStorage } = __webpack_require__(9336)
-const { kConstruct } = __webpack_require__(1554)
+const { CacheStorage } = __webpack_require__(1351)
+const { kConstruct } = __webpack_require__(6691)
 
 // Cache & CacheStorage are tightly coupled with fetch. Even if it may run
 // in an older version of Node, it doesn't have any use without fetch.
 __rspack_unused_export = new CacheStorage(kConstruct)
 
-const { deleteCookie, getCookies, getSetCookies, setCookie } = __webpack_require__(4314)
+const { deleteCookie, getCookies, getSetCookies, setCookie } = __webpack_require__(4963)
 
 __rspack_unused_export = deleteCookie
 __rspack_unused_export = getCookies
 __rspack_unused_export = getSetCookies
 __rspack_unused_export = setCookie
 
-const { parseMIMEType, serializeAMimeType } = __webpack_require__(4313)
+const { parseMIMEType, serializeAMimeType } = __webpack_require__(1098)
 
 __rspack_unused_export = parseMIMEType
 __rspack_unused_export = serializeAMimeType
 
-const { CloseEvent, ErrorEvent, MessageEvent } = __webpack_require__(6081)
-/* unused reexport */ __webpack_require__(7125)/* .WebSocket */.WebSocket
+const { CloseEvent, ErrorEvent, MessageEvent } = __webpack_require__(7146)
+/* unused reexport */ __webpack_require__(2476)/* .WebSocket */.WebSocket
 __rspack_unused_export = CloseEvent
 __rspack_unused_export = ErrorEvent
 __rspack_unused_export = MessageEvent
@@ -1279,15 +1279,15 @@ __rspack_unused_export = MockPool
 __rspack_unused_export = MockAgent
 __rspack_unused_export = mockErrors
 
-const { EventSource } = __webpack_require__(7653)
+const { EventSource } = __webpack_require__(6924)
 
 __rspack_unused_export = EventSource
 
 
 },
-8171(module, __unused_rspack_exports, __webpack_require__) {
-const { addAbortListener } = __webpack_require__(479)
-const { RequestAbortedError } = __webpack_require__(1592)
+4996(module, __unused_rspack_exports, __webpack_require__) {
+const { addAbortListener } = __webpack_require__(1166)
+const { RequestAbortedError } = __webpack_require__(1309)
 
 const kListener = Symbol('kListener')
 const kSignal = Symbol('kSignal')
@@ -1346,14 +1346,14 @@ module.exports = {
 
 
 },
-1975(module, __unused_rspack_exports, __webpack_require__) {
+9930(module, __unused_rspack_exports, __webpack_require__) {
 
 
 const assert = __webpack_require__(4589)
 const { AsyncResource } = __webpack_require__(6698)
-const { InvalidArgumentError, SocketError } = __webpack_require__(1592)
-const util = __webpack_require__(479)
-const { addSignal, removeSignal } = __webpack_require__(8171)
+const { InvalidArgumentError, SocketError } = __webpack_require__(1309)
+const util = __webpack_require__(1166)
+const { addSignal, removeSignal } = __webpack_require__(4996)
 
 class ConnectHandler extends AsyncResource {
   constructor (opts, callback) {
@@ -1458,7 +1458,7 @@ module.exports = connect
 
 
 },
-2011(module, __unused_rspack_exports, __webpack_require__) {
+7680(module, __unused_rspack_exports, __webpack_require__) {
 
 
 const {
@@ -1470,10 +1470,10 @@ const {
   InvalidArgumentError,
   InvalidReturnValueError,
   RequestAbortedError
-} = __webpack_require__(1592)
-const util = __webpack_require__(479)
+} = __webpack_require__(1309)
+const util = __webpack_require__(1166)
 const { AsyncResource } = __webpack_require__(6698)
-const { addSignal, removeSignal } = __webpack_require__(8171)
+const { addSignal, removeSignal } = __webpack_require__(4996)
 const assert = __webpack_require__(4589)
 
 const kResume = Symbol('resume')
@@ -1713,14 +1713,14 @@ module.exports = pipeline
 
 
 },
-9308(module, __unused_rspack_exports, __webpack_require__) {
+1989(module, __unused_rspack_exports, __webpack_require__) {
 
 
 const assert = __webpack_require__(4589)
-const { Readable } = __webpack_require__(5210)
-const { InvalidArgumentError, RequestAbortedError } = __webpack_require__(1592)
-const util = __webpack_require__(479)
-const { getResolveErrorBodyCallback } = __webpack_require__(310)
+const { Readable } = __webpack_require__(6749)
+const { InvalidArgumentError, RequestAbortedError } = __webpack_require__(1309)
+const util = __webpack_require__(1166)
+const { getResolveErrorBodyCallback } = __webpack_require__(6373)
 const { AsyncResource } = __webpack_require__(6698)
 
 class RequestHandler extends AsyncResource {
@@ -1931,16 +1931,16 @@ module.exports.RequestHandler = RequestHandler
 
 
 },
-2829(module, __unused_rspack_exports, __webpack_require__) {
+2038(module, __unused_rspack_exports, __webpack_require__) {
 
 
 const assert = __webpack_require__(4589)
 const { finished, PassThrough } = __webpack_require__(7075)
-const { InvalidArgumentError, InvalidReturnValueError } = __webpack_require__(1592)
-const util = __webpack_require__(479)
-const { getResolveErrorBodyCallback } = __webpack_require__(310)
+const { InvalidArgumentError, InvalidReturnValueError } = __webpack_require__(1309)
+const util = __webpack_require__(1166)
+const { getResolveErrorBodyCallback } = __webpack_require__(6373)
 const { AsyncResource } = __webpack_require__(6698)
-const { addSignal, removeSignal } = __webpack_require__(8171)
+const { addSignal, removeSignal } = __webpack_require__(4996)
 
 class StreamHandler extends AsyncResource {
   constructor (opts, factory, callback) {
@@ -1990,6 +1990,9 @@ class StreamHandler extends AsyncResource {
     this.body = body
     this.onInfo = onInfo || null
     this.throwOnError = throwOnError || false
+    // Set once the factory's writable is tracked: from then on its lifecycle
+    // owns the callback, which must not be invoked from onError.
+    this.responseStarted = false
 
     if (util.isStream(body)) {
       body.on('error', (err) => {
@@ -2068,12 +2071,16 @@ class StreamHandler extends AsyncResource {
         }
 
         this.callback = null
-        this.runInAsyncScope(callback, null, err || null, { opaque, trailers })
+        if (callback) {
+          this.runInAsyncScope(callback, null, err || null, { opaque, trailers })
+        }
 
         if (err) {
           abort()
         }
       })
+
+      this.responseStarted = true
     }
 
     res.on('drain', resume)
@@ -2117,7 +2124,7 @@ class StreamHandler extends AsyncResource {
     if (res) {
       this.res = null
       util.destroy(res, err)
-    } else if (callback) {
+    } else if (callback && !this.responseStarted) {
       this.callback = null
       queueMicrotask(() => {
         this.runInAsyncScope(callback, null, err, { opaque })
@@ -2155,13 +2162,13 @@ module.exports = stream
 
 
 },
-5693(module, __unused_rspack_exports, __webpack_require__) {
+7316(module, __unused_rspack_exports, __webpack_require__) {
 
 
-const { InvalidArgumentError, SocketError } = __webpack_require__(1592)
+const { InvalidArgumentError, SocketError } = __webpack_require__(1309)
 const { AsyncResource } = __webpack_require__(6698)
-const util = __webpack_require__(479)
-const { addSignal, removeSignal } = __webpack_require__(8171)
+const util = __webpack_require__(1166)
+const { addSignal, removeSignal } = __webpack_require__(4996)
 const assert = __webpack_require__(4589)
 
 class UpgradeHandler extends AsyncResource {
@@ -2267,27 +2274,27 @@ module.exports = upgrade
 
 
 },
-7300(module, __unused_rspack_exports, __webpack_require__) {
+8229(module, __unused_rspack_exports, __webpack_require__) {
 
 
-module.exports.request = __webpack_require__(9308)
-module.exports.stream = __webpack_require__(2829)
-module.exports.pipeline = __webpack_require__(2011)
-module.exports.upgrade = __webpack_require__(5693)
-module.exports.connect = __webpack_require__(1975)
+module.exports.request = __webpack_require__(1989)
+module.exports.stream = __webpack_require__(2038)
+module.exports.pipeline = __webpack_require__(7680)
+module.exports.upgrade = __webpack_require__(7316)
+module.exports.connect = __webpack_require__(9930)
 
 
 },
-5210(module, __unused_rspack_exports, __webpack_require__) {
+6749(module, __unused_rspack_exports, __webpack_require__) {
 // Ported from https://github.com/nodejs/undici/pull/907
 
 
 
 const assert = __webpack_require__(4589)
 const { Readable } = __webpack_require__(7075)
-const { RequestAbortedError, NotSupportedError, InvalidArgumentError, AbortError } = __webpack_require__(1592)
-const util = __webpack_require__(479)
-const { ReadableStreamFrom } = __webpack_require__(479)
+const { RequestAbortedError, NotSupportedError, InvalidArgumentError, AbortError } = __webpack_require__(1309)
+const util = __webpack_require__(1166)
+const { ReadableStreamFrom } = __webpack_require__(1166)
 
 const kConsume = Symbol('kConsume')
 const kReading = Symbol('kReading')
@@ -2667,13 +2674,13 @@ module.exports = { Readable: BodyReadable, chunksDecode }
 
 
 },
-310(module, __unused_rspack_exports, __webpack_require__) {
+6373(module, __unused_rspack_exports, __webpack_require__) {
 const assert = __webpack_require__(4589)
 const {
   ResponseStatusCodeError
-} = __webpack_require__(1592)
+} = __webpack_require__(1309)
 
-const { chunksDecode } = __webpack_require__(5210)
+const { chunksDecode } = __webpack_require__(6749)
 const CHUNK_LIMIT = 128 * 1024
 
 async function getResolveErrorBodyCallback ({ callback, body, contentType, statusCode, statusMessage, headers }) {
@@ -2764,14 +2771,14 @@ module.exports = {
 
 
 },
-1133(module, __unused_rspack_exports, __webpack_require__) {
+878(module, __unused_rspack_exports, __webpack_require__) {
 
 
 const net = __webpack_require__(7030)
 const assert = __webpack_require__(4589)
-const util = __webpack_require__(479)
-const { InvalidArgumentError, ConnectTimeoutError } = __webpack_require__(1592)
-const timers = __webpack_require__(9912)
+const util = __webpack_require__(1166)
+const { InvalidArgumentError, ConnectTimeoutError } = __webpack_require__(1309)
+const timers = __webpack_require__(5173)
 
 function noop () {}
 
@@ -3008,7 +3015,7 @@ module.exports = buildConnector
 
 
 },
-9250(module) {
+9153(module) {
 
 
 /** @type {Record<string, string | undefined>} */
@@ -3130,7 +3137,7 @@ module.exports = {
 
 
 },
-5031(module, __unused_rspack_exports, __webpack_require__) {
+944(module, __unused_rspack_exports, __webpack_require__) {
 
 const diagnosticsChannel = __webpack_require__(3053)
 const util = __webpack_require__(7975)
@@ -3336,7 +3343,7 @@ module.exports = {
 
 
 },
-1592(module) {
+1309(module) {
 
 
 const kUndiciError = Symbol.for('undici.error.UND_ERR')
@@ -3765,13 +3772,13 @@ module.exports = {
 
 
 },
-6998(module, __unused_rspack_exports, __webpack_require__) {
+9201(module, __unused_rspack_exports, __webpack_require__) {
 
 
 const {
   InvalidArgumentError,
   NotSupportedError
-} = __webpack_require__(1592)
+} = __webpack_require__(1309)
 const assert = __webpack_require__(4589)
 const {
   isValidHTTPToken,
@@ -3786,9 +3793,9 @@ const {
   validateHandler,
   getServerName,
   normalizedMethodRecords
-} = __webpack_require__(479)
-const { channels } = __webpack_require__(5031)
-const { headerNameLowerCasedRecord } = __webpack_require__(9250)
+} = __webpack_require__(1166)
+const { channels } = __webpack_require__(944)
+const { headerNameLowerCasedRecord } = __webpack_require__(9153)
 
 // Verifies that a given path is valid does not contain control chars \x00 to \x20
 const invalidPathRegex = /[^\u0021-\u00ff]/
@@ -4251,7 +4258,7 @@ module.exports = Request
 
 
 },
-642(module) {
+4333(module) {
 module.exports = {
   kClose: Symbol('close'),
   kDestroy: Symbol('destroy'),
@@ -4322,13 +4329,13 @@ module.exports = {
 
 
 },
-9747(module, __unused_rspack_exports, __webpack_require__) {
+98(module, __unused_rspack_exports, __webpack_require__) {
 
 
 const {
   wellknownHeaderNames,
   headerNameLowerCasedRecord
-} = __webpack_require__(9250)
+} = __webpack_require__(9153)
 
 class TstNode {
   /** @type {any} */
@@ -4478,11 +4485,11 @@ module.exports = {
 
 
 },
-479(module, __unused_rspack_exports, __webpack_require__) {
+1166(module, __unused_rspack_exports, __webpack_require__) {
 
 
 const assert = __webpack_require__(4589)
-const { kDestroyed, kBodyUsed, kListeners, kBody } = __webpack_require__(642)
+const { kDestroyed, kBodyUsed, kListeners, kBody } = __webpack_require__(4333)
 const { IncomingMessage } = __webpack_require__(7067)
 const stream = __webpack_require__(7075)
 const net = __webpack_require__(7030)
@@ -4490,9 +4497,9 @@ const { Blob } = __webpack_require__(4573)
 const nodeUtil = __webpack_require__(7975)
 const { stringify } = __webpack_require__(1792)
 const { EventEmitter: EE } = __webpack_require__(8474)
-const { InvalidArgumentError } = __webpack_require__(1592)
-const { headerNameLowerCasedRecord } = __webpack_require__(9250)
-const { tree } = __webpack_require__(9747)
+const { InvalidArgumentError } = __webpack_require__(1309)
+const { headerNameLowerCasedRecord } = __webpack_require__(9153)
+const { tree } = __webpack_require__(98)
 
 const [nodeMajor, nodeMinor] = process.versions.node.split('.').map(v => Number(v))
 
@@ -5201,16 +5208,16 @@ module.exports = {
 
 
 },
-9996(module, __unused_rspack_exports, __webpack_require__) {
+4303(module, __unused_rspack_exports, __webpack_require__) {
 
 
-const { InvalidArgumentError } = __webpack_require__(1592)
-const { kClients, kRunning, kClose, kDestroy, kDispatch, kInterceptors } = __webpack_require__(642)
-const DispatcherBase = __webpack_require__(44)
-const Pool = __webpack_require__(2567)
-const Client = __webpack_require__(5194)
-const util = __webpack_require__(479)
-const createRedirectInterceptor = __webpack_require__(3697)
+const { InvalidArgumentError } = __webpack_require__(1309)
+const { kClients, kRunning, kClose, kDestroy, kDispatch, kInterceptors } = __webpack_require__(4333)
+const DispatcherBase = __webpack_require__(8183)
+const Pool = __webpack_require__(202)
+const Client = __webpack_require__(2323)
+const util = __webpack_require__(1166)
+const createRedirectInterceptor = __webpack_require__(2374)
 
 const kOnConnect = Symbol('onConnect')
 const kOnDisconnect = Symbol('onDisconnect')
@@ -5338,13 +5345,13 @@ module.exports = Agent
 
 
 },
-5148(module, __unused_rspack_exports, __webpack_require__) {
+4659(module, __unused_rspack_exports, __webpack_require__) {
 
 
 const {
   BalancedPoolMissingUpstreamError,
   InvalidArgumentError
-} = __webpack_require__(1592)
+} = __webpack_require__(1309)
 const {
   PoolBase,
   kClients,
@@ -5352,10 +5359,10 @@ const {
   kAddClient,
   kRemoveClient,
   kGetDispatcher
-} = __webpack_require__(5533)
-const Pool = __webpack_require__(2567)
-const { kUrl, kInterceptors } = __webpack_require__(642)
-const { parseOrigin } = __webpack_require__(479)
+} = __webpack_require__(2194)
+const Pool = __webpack_require__(202)
+const { kUrl, kInterceptors } = __webpack_require__(4333)
+const { parseOrigin } = __webpack_require__(1166)
 const kFactory = Symbol('factory')
 
 const kOptions = Symbol('options')
@@ -5551,15 +5558,15 @@ module.exports = BalancedPool
 
 
 },
-1212(module, __unused_rspack_exports, __webpack_require__) {
+8911(module, __unused_rspack_exports, __webpack_require__) {
 
 
 /* global WebAssembly */
 
 const assert = __webpack_require__(4589)
-const util = __webpack_require__(479)
-const { channels } = __webpack_require__(5031)
-const timers = __webpack_require__(9912)
+const util = __webpack_require__(1166)
+const { channels } = __webpack_require__(944)
+const timers = __webpack_require__(5173)
 const {
   RequestContentLengthMismatchError,
   ResponseContentLengthMismatchError,
@@ -5572,7 +5579,7 @@ const {
   BodyTimeoutError,
   HTTPParserError,
   ResponseExceededMaxSizeError
-} = __webpack_require__(1592)
+} = __webpack_require__(1309)
 const {
   kUrl,
   kReset,
@@ -5605,9 +5612,9 @@ const {
   kOnError,
   kResume,
   kHTTPContext
-} = __webpack_require__(642)
+} = __webpack_require__(4333)
 
-const constants = __webpack_require__(7793)
+const constants = __webpack_require__(6030)
 const EMPTY_BUF = Buffer.alloc(0)
 const FastBuffer = Buffer[Symbol.species]
 const addListener = util.addListener
@@ -5619,11 +5626,11 @@ const kSocketUsed = Symbol('kSocketUsed')
 let extractBody
 
 async function lazyllhttp () {
-  const llhttpWasmData = process.env.JEST_WORKER_ID ? __webpack_require__(6499) : undefined
+  const llhttpWasmData = process.env.JEST_WORKER_ID ? __webpack_require__(2484) : undefined
 
   let mod
   try {
-    mod = await WebAssembly.compile(__webpack_require__(6025))
+    mod = await WebAssembly.compile(__webpack_require__(2236))
   } catch (e) {
     /* istanbul ignore next */
 
@@ -5631,7 +5638,7 @@ async function lazyllhttp () {
     // being enabled, but the occurring of this other error
     // * https://github.com/emscripten-core/emscripten/issues/11495
     // got me to remove that check to avoid breaking Node 12.
-    mod = await WebAssembly.compile(llhttpWasmData || __webpack_require__(6499))
+    mod = await WebAssembly.compile(llhttpWasmData || __webpack_require__(2484))
   }
 
   return await WebAssembly.instantiate(mod, {
@@ -5857,9 +5864,31 @@ class Parser {
   finish () {
     assert(currentParser === null)
     assert(this.ptr != null)
-    assert(!this.paused)
 
     const { llhttp } = this
+
+    // The peer closed the connection. If the body parser was paused by
+    // backpressure we must finish parsing before signalling EOF, otherwise
+    // llhttp_finish() would crash (it used to assert !paused) or report a
+    // half-parsed message. Backpressure is advisory here: onData keeps buffering
+    // delivered bytes into the response stream, so resume across pauses and
+    // drain whatever is still buffered on the socket. A Content-Length/chunked
+    // body reaches on_message_complete during execute(); an EOF-delimited body
+    // stays paused (its length is unknown) and is completed by llhttp_finish().
+    if (this.paused) {
+      let data
+      do {
+        llhttp.llhttp_resume(this.ptr)
+        this.paused = false
+        data = this.socket.read() || EMPTY_BUF
+        this.execute(data)
+      } while (this.paused && data.length > 0)
+
+      if (this.paused) {
+        llhttp.llhttp_resume(this.ptr)
+        this.paused = false
+      }
+    }
 
     let ret
 
@@ -6546,7 +6575,7 @@ function writeH1 (client, request) {
 
   if (util.isFormDataLike(body)) {
     if (!extractBody) {
-      extractBody = (__webpack_require__(8177)/* .extractBody */.extractBody)
+      extractBody = (__webpack_require__(3526)/* .extractBody */.extractBody)
     }
 
     const [bodyStream, contentType] = extractBody(body)
@@ -7068,19 +7097,19 @@ module.exports = connectH1
 
 
 },
-7301(module, __unused_rspack_exports, __webpack_require__) {
+8002(module, __unused_rspack_exports, __webpack_require__) {
 
 
 const assert = __webpack_require__(4589)
 const { errorMonitor } = __webpack_require__(8474)
 const { pipeline } = __webpack_require__(7075)
-const util = __webpack_require__(479)
+const util = __webpack_require__(1166)
 const {
   RequestContentLengthMismatchError,
   RequestAbortedError,
   SocketError,
   InformationalError
-} = __webpack_require__(1592)
+} = __webpack_require__(1309)
 const {
   kUrl,
   kReset,
@@ -7099,7 +7128,7 @@ const {
   kResume,
   kSize,
   kHTTPContext
-} = __webpack_require__(642)
+} = __webpack_require__(4333)
 
 const kOpenStreams = Symbol('open streams')
 
@@ -7505,7 +7534,7 @@ function writeH2 (client, request) {
   let contentLength = util.bodyLength(body)
 
   if (util.isFormDataLike(body)) {
-    extractBody ??= (__webpack_require__(8177)/* .extractBody */.extractBody)
+    extractBody ??= (__webpack_require__(3526)/* .extractBody */.extractBody)
 
     const [bodyStream, contentType] = extractBody(body)
     headers['content-type'] = contentType
@@ -7864,7 +7893,7 @@ module.exports = connectH2
 
 
 },
-5194(module, __unused_rspack_exports, __webpack_require__) {
+2323(module, __unused_rspack_exports, __webpack_require__) {
 // @ts-check
 
 
@@ -7872,16 +7901,16 @@ module.exports = connectH2
 const assert = __webpack_require__(4589)
 const net = __webpack_require__(7030)
 const http = __webpack_require__(7067)
-const util = __webpack_require__(479)
-const { channels } = __webpack_require__(5031)
-const Request = __webpack_require__(6998)
-const DispatcherBase = __webpack_require__(44)
+const util = __webpack_require__(1166)
+const { channels } = __webpack_require__(944)
+const Request = __webpack_require__(9201)
+const DispatcherBase = __webpack_require__(8183)
 const {
   InvalidArgumentError,
   InformationalError,
   ClientDestroyedError
-} = __webpack_require__(1592)
-const buildConnector = __webpack_require__(1133)
+} = __webpack_require__(1309)
+const buildConnector = __webpack_require__(878)
 const {
   kUrl,
   kServerName,
@@ -7923,9 +7952,9 @@ const {
   kHTTPContext,
   kMaxConcurrentStreams,
   kResume
-} = __webpack_require__(642)
-const connectH1 = __webpack_require__(1212)
-const connectH2 = __webpack_require__(7301)
+} = __webpack_require__(4333)
+const connectH1 = __webpack_require__(8911)
+const connectH2 = __webpack_require__(8002)
 let deprecatedInterceptorWarned = false
 
 const kClosedResolve = Symbol('kClosedResolve')
@@ -8233,7 +8262,7 @@ class Client extends DispatcherBase {
   }
 }
 
-const createRedirectInterceptor = __webpack_require__(3697)
+const createRedirectInterceptor = __webpack_require__(2374)
 
 function onError (client, err) {
   if (
@@ -8492,17 +8521,17 @@ module.exports = Client
 
 
 },
-44(module, __unused_rspack_exports, __webpack_require__) {
+8183(module, __unused_rspack_exports, __webpack_require__) {
 
 
 const buffer = __webpack_require__(4573)
-const Dispatcher = __webpack_require__(2104)
+const Dispatcher = __webpack_require__(5461)
 const {
   ClientDestroyedError,
   ClientClosedError,
   InvalidArgumentError
-} = __webpack_require__(1592)
-const { kDestroy, kClose, kClosed, kDestroyed, kDispatch, kInterceptors } = __webpack_require__(642)
+} = __webpack_require__(1309)
+const { kDestroy, kClose, kClosed, kDestroyed, kDispatch, kInterceptors } = __webpack_require__(4333)
 
 const kOnDestroyed = Symbol('onDestroyed')
 const kOnClosed = Symbol('onClosed')
@@ -8704,7 +8733,7 @@ module.exports = DispatcherBase
 
 
 },
-2104(module, __unused_rspack_exports, __webpack_require__) {
+5461(module, __unused_rspack_exports, __webpack_require__) {
 
 const EventEmitter = __webpack_require__(8474)
 
@@ -8773,13 +8802,13 @@ module.exports = Dispatcher
 
 
 },
-6398(module, __unused_rspack_exports, __webpack_require__) {
+9207(module, __unused_rspack_exports, __webpack_require__) {
 
 
-const DispatcherBase = __webpack_require__(44)
-const { kClose, kDestroy, kClosed, kDestroyed, kDispatch, kNoProxyAgent, kHttpProxyAgent, kHttpsProxyAgent } = __webpack_require__(642)
-const ProxyAgent = __webpack_require__(5629)
-const Agent = __webpack_require__(9996)
+const DispatcherBase = __webpack_require__(8183)
+const { kClose, kDestroy, kClosed, kDestroyed, kDispatch, kNoProxyAgent, kHttpProxyAgent, kHttpsProxyAgent } = __webpack_require__(4333)
+const ProxyAgent = __webpack_require__(858)
+const Agent = __webpack_require__(4303)
 
 const DEFAULT_PORTS = {
   'http:': 80,
@@ -8806,18 +8835,36 @@ class EnvHttpProxyAgent extends DispatcherBase {
 
     const { httpProxy, httpsProxy, noProxy, ...agentOpts } = opts
 
-    this[kNoProxyAgent] = new Agent(agentOpts)
+    // The environment picks the route (direct, NO_PROXY or proxied), so the
+    // TLS options for the target must apply on every route, merged the same
+    // way: field by field, `connect` over `requestTls` over `tls`. The direct
+    // Agent reads them from `connect` and `tls`, a ProxyAgent from
+    // `requestTls`. A `connect` function is a custom connector: it is used
+    // as-is on direct routes and cannot be applied to the target of a proxy.
+    const { connect, tls, requestTls } = agentOpts
+    const connectOpts = typeof connect === 'function' ? undefined : connect
+    const tlsOpts = typeof tls === 'object' ? tls : undefined
+
+    this[kNoProxyAgent] = new Agent(
+      requestTls && typeof connect !== 'function'
+        ? { ...agentOpts, connect: { ...requestTls, ...connect } }
+        : agentOpts
+    )
+
+    const proxyOpts = connectOpts || tlsOpts
+      ? { ...agentOpts, requestTls: { ...tlsOpts, ...requestTls, ...connectOpts } }
+      : agentOpts
 
     const HTTP_PROXY = httpProxy ?? process.env.http_proxy ?? process.env.HTTP_PROXY
     if (HTTP_PROXY) {
-      this[kHttpProxyAgent] = new ProxyAgent({ ...agentOpts, uri: HTTP_PROXY })
+      this[kHttpProxyAgent] = new ProxyAgent({ ...proxyOpts, uri: HTTP_PROXY })
     } else {
       this[kHttpProxyAgent] = this[kNoProxyAgent]
     }
 
     const HTTPS_PROXY = httpsProxy ?? process.env.https_proxy ?? process.env.HTTPS_PROXY
     if (HTTPS_PROXY) {
-      this[kHttpsProxyAgent] = new ProxyAgent({ ...agentOpts, uri: HTTPS_PROXY })
+      this[kHttpsProxyAgent] = new ProxyAgent({ ...proxyOpts, uri: HTTPS_PROXY })
     } else {
       this[kHttpsProxyAgent] = this[kHttpProxyAgent]
     }
@@ -8937,7 +8984,7 @@ module.exports = EnvHttpProxyAgent
 
 
 },
-5453(module) {
+6362(module) {
 /* eslint-disable */
 
 
@@ -9058,13 +9105,13 @@ module.exports = class FixedQueue {
 
 
 },
-5533(module, __unused_rspack_exports, __webpack_require__) {
+2194(module, __unused_rspack_exports, __webpack_require__) {
 
 
-const DispatcherBase = __webpack_require__(44)
-const FixedQueue = __webpack_require__(5453)
-const { kConnected, kSize, kRunning, kPending, kQueued, kBusy, kFree, kUrl, kClose, kDestroy, kDispatch } = __webpack_require__(642)
-const PoolStats = __webpack_require__(3037)
+const DispatcherBase = __webpack_require__(8183)
+const FixedQueue = __webpack_require__(6362)
+const { kConnected, kSize, kRunning, kPending, kQueued, kBusy, kFree, kUrl, kClose, kDestroy, kDispatch } = __webpack_require__(4333)
+const PoolStats = __webpack_require__(5556)
 
 const kClients = Symbol('clients')
 const kNeedDrain = Symbol('needDrain')
@@ -9256,8 +9303,8 @@ module.exports = {
 
 
 },
-3037(module, __unused_rspack_exports, __webpack_require__) {
-const { kFree, kConnected, kPending, kQueued, kRunning, kSize } = __webpack_require__(642)
+5556(module, __unused_rspack_exports, __webpack_require__) {
+const { kFree, kConnected, kPending, kQueued, kRunning, kSize } = __webpack_require__(4333)
 const kPool = Symbol('pool')
 
 class PoolStats {
@@ -9294,7 +9341,7 @@ module.exports = PoolStats
 
 
 },
-2567(module, __unused_rspack_exports, __webpack_require__) {
+202(module, __unused_rspack_exports, __webpack_require__) {
 
 
 const {
@@ -9303,14 +9350,14 @@ const {
   kNeedDrain,
   kAddClient,
   kGetDispatcher
-} = __webpack_require__(5533)
-const Client = __webpack_require__(5194)
+} = __webpack_require__(2194)
+const Client = __webpack_require__(2323)
 const {
   InvalidArgumentError
-} = __webpack_require__(1592)
-const util = __webpack_require__(479)
-const { kUrl, kInterceptors } = __webpack_require__(642)
-const buildConnector = __webpack_require__(1133)
+} = __webpack_require__(1309)
+const util = __webpack_require__(1166)
+const { kUrl, kInterceptors } = __webpack_require__(4333)
+const buildConnector = __webpack_require__(878)
 
 const kOptions = Symbol('options')
 const kConnections = Symbol('connections')
@@ -9405,17 +9452,17 @@ module.exports = Pool
 
 
 },
-5629(module, __unused_rspack_exports, __webpack_require__) {
+858(module, __unused_rspack_exports, __webpack_require__) {
 
 
-const { kProxy, kClose, kDestroy, kDispatch, kInterceptors } = __webpack_require__(642)
+const { kProxy, kClose, kDestroy, kDispatch, kInterceptors } = __webpack_require__(4333)
 const { URL } = __webpack_require__(3136)
-const Agent = __webpack_require__(9996)
-const Pool = __webpack_require__(2567)
-const DispatcherBase = __webpack_require__(44)
-const { InvalidArgumentError, RequestAbortedError, SecureProxyConnectionError } = __webpack_require__(1592)
-const buildConnector = __webpack_require__(1133)
-const Client = __webpack_require__(5194)
+const Agent = __webpack_require__(4303)
+const Pool = __webpack_require__(202)
+const DispatcherBase = __webpack_require__(8183)
+const { InvalidArgumentError, RequestAbortedError, SecureProxyConnectionError } = __webpack_require__(1309)
+const buildConnector = __webpack_require__(878)
+const Client = __webpack_require__(2323)
 
 const kAgent = Symbol('proxy agent')
 const kClient = Symbol('proxy client')
@@ -9522,7 +9569,10 @@ class ProxyAgent extends DispatcherBase {
       : []
     this[kRequestTls] = opts.requestTls
     this[kProxyTls] = opts.proxyTls
-    this[kProxyHeaders] = opts.headers || {}
+    // Copy the caller's headers: proxy-authorization is added below, and it
+    // must not leak into an object the caller shares with other agents (such
+    // as the HTTP and HTTPS proxies of an EnvHttpProxyAgent) or requests.
+    this[kProxyHeaders] = { ...opts.headers }
     this[kTunnelProxy] = proxyTunnel
 
     if (opts.auth && opts.token) {
@@ -9683,11 +9733,11 @@ module.exports = ProxyAgent
 
 
 },
-5283(module, __unused_rspack_exports, __webpack_require__) {
+1132(module, __unused_rspack_exports, __webpack_require__) {
 
 
-const Dispatcher = __webpack_require__(2104)
-const RetryHandler = __webpack_require__(3975)
+const Dispatcher = __webpack_require__(5461)
+const RetryHandler = __webpack_require__(4490)
 
 class RetryAgent extends Dispatcher {
   #agent = null
@@ -9722,14 +9772,17 @@ module.exports = RetryAgent
 
 
 },
-1808(module, __unused_rspack_exports, __webpack_require__) {
+9507(module, __unused_rspack_exports, __webpack_require__) {
 
 
 // We include a version number for the Dispatcher API. In case of breaking changes,
 // this version number must be increased to avoid conflicts.
 const globalDispatcher = Symbol.for('undici.globalDispatcher.1')
-const { InvalidArgumentError } = __webpack_require__(1592)
-const Agent = __webpack_require__(9996)
+const { InvalidArgumentError } = __webpack_require__(1309)
+const Agent = __webpack_require__(4303)
+
+// Fallback storage for when globalThis is not extensible (e.g. frozen)
+let fallbackDispatcher
 
 if (getGlobalDispatcher() === undefined) {
   setGlobalDispatcher(new Agent())
@@ -9739,16 +9792,27 @@ function setGlobalDispatcher (agent) {
   if (!agent || typeof agent.dispatch !== 'function') {
     throw new InvalidArgumentError('Argument agent must implement Agent')
   }
-  Object.defineProperty(globalThis, globalDispatcher, {
-    value: agent,
-    writable: true,
-    enumerable: false,
-    configurable: false
-  })
+
+  try {
+    Object.defineProperty(globalThis, globalDispatcher, {
+      value: agent,
+      writable: true,
+      enumerable: false,
+      configurable: false
+    })
+  } catch (err) {
+    // globalThis is not extensible (e.g. Object.freeze(globalThis))
+    // Use fallback storage instead
+    if (err instanceof TypeError) {
+      fallbackDispatcher = agent
+      return
+    }
+    throw err
+  }
 }
 
 function getGlobalDispatcher () {
-  return globalThis[globalDispatcher]
+  return globalThis[globalDispatcher] ?? fallbackDispatcher
 }
 
 module.exports = {
@@ -9758,7 +9822,7 @@ module.exports = {
 
 
 },
-5564(module) {
+9361(module) {
 
 
 module.exports = class DecoratorHandler {
@@ -9806,13 +9870,13 @@ module.exports = class DecoratorHandler {
 
 
 },
-4039(module, __unused_rspack_exports, __webpack_require__) {
+4828(module, __unused_rspack_exports, __webpack_require__) {
 
 
-const util = __webpack_require__(479)
-const { kBodyUsed } = __webpack_require__(642)
+const util = __webpack_require__(1166)
+const { kBodyUsed } = __webpack_require__(4333)
 const assert = __webpack_require__(4589)
-const { InvalidArgumentError } = __webpack_require__(1592)
+const { InvalidArgumentError } = __webpack_require__(1309)
 const EE = __webpack_require__(8474)
 
 const redirectableStatusCodes = [300, 301, 302, 303, 307, 308]
@@ -9925,8 +9989,17 @@ class RedirectHandler {
     // Remove headers referring to the original URL.
     // By default it is Host only, unless it's a 303 (see below), which removes also all Content-* headers.
     // https://tools.ietf.org/html/rfc7231#section-6.4
-    this.opts.headers = cleanRequestHeaders(this.opts.headers, statusCode === 303, this.opts.origin !== origin)
+    // this.opts.origin may be a URL object or a non-canonical string, while
+    // origin is always URL.origin, so compare normalized origins.
+    const crossOrigin = !this.opts.origin || new URL(this.opts.origin).origin !== origin
+    this.opts.headers = cleanRequestHeaders(this.opts.headers, statusCode === 303, crossOrigin)
     this.opts.path = path
+    if (crossOrigin && this.opts.servername != null) {
+      // A TLS servername chosen for the original host must not be used to
+      // verify the certificate of another origin. Let the next request derive
+      // it from the new host instead.
+      this.opts.servername = null
+    }
     this.opts.origin = origin
     this.opts.maxRedirections = 0
     this.opts.query = null
@@ -10042,18 +10115,18 @@ module.exports = RedirectHandler
 
 
 },
-3975(module, __unused_rspack_exports, __webpack_require__) {
+4490(module, __unused_rspack_exports, __webpack_require__) {
 
 const assert = __webpack_require__(4589)
 
-const { kRetryHandlerDefaultRetry } = __webpack_require__(642)
-const { RequestRetryError } = __webpack_require__(1592)
+const { kRetryHandlerDefaultRetry } = __webpack_require__(4333)
+const { RequestRetryError } = __webpack_require__(1309)
 const {
   isDisturbed,
   parseHeaders,
   parseRangeHeader,
   wrapRequestBody
-} = __webpack_require__(479)
+} = __webpack_require__(1166)
 
 function calculateRetryAfterHeader (retryAfter) {
   const current = Date.now()
@@ -10483,12 +10556,12 @@ module.exports = RetryHandler
 
 
 },
-2732(module, __unused_rspack_exports, __webpack_require__) {
+2049(module, __unused_rspack_exports, __webpack_require__) {
 
 const { isIP } = __webpack_require__(7030)
 const { lookup } = __webpack_require__(610)
-const DecoratorHandler = __webpack_require__(5564)
-const { InvalidArgumentError, InformationalError } = __webpack_require__(1592)
+const DecoratorHandler = __webpack_require__(9361)
+const { InvalidArgumentError, InformationalError } = __webpack_require__(1309)
 const maxInt = Math.pow(2, 31) - 1
 
 class DNSInstance {
@@ -10862,12 +10935,12 @@ module.exports = interceptorOpts => {
 
 
 },
-3201(module, __unused_rspack_exports, __webpack_require__) {
+4550(module, __unused_rspack_exports, __webpack_require__) {
 
 
-const util = __webpack_require__(479)
-const { InvalidArgumentError, RequestAbortedError } = __webpack_require__(1592)
-const DecoratorHandler = __webpack_require__(5564)
+const util = __webpack_require__(1166)
+const { InvalidArgumentError, RequestAbortedError } = __webpack_require__(1309)
+const DecoratorHandler = __webpack_require__(9361)
 
 class DumpHandler extends DecoratorHandler {
   #maxSize = 1024 * 1024
@@ -10989,10 +11062,10 @@ module.exports = createDumpInterceptor
 
 
 },
-3697(module, __unused_rspack_exports, __webpack_require__) {
+2374(module, __unused_rspack_exports, __webpack_require__) {
 
 
-const RedirectHandler = __webpack_require__(4039)
+const RedirectHandler = __webpack_require__(4828)
 
 function createRedirectInterceptor ({ maxRedirections: defaultMaxRedirections }) {
   return (dispatch) => {
@@ -11014,9 +11087,9 @@ module.exports = createRedirectInterceptor
 
 
 },
-5231(module, __unused_rspack_exports, __webpack_require__) {
+5040(module, __unused_rspack_exports, __webpack_require__) {
 
-const RedirectHandler = __webpack_require__(4039)
+const RedirectHandler = __webpack_require__(4828)
 
 module.exports = opts => {
   const globalMaxRedirections = opts?.maxRedirections
@@ -11042,9 +11115,9 @@ module.exports = opts => {
 
 
 },
-3189(module, __unused_rspack_exports, __webpack_require__) {
+0(module, __unused_rspack_exports, __webpack_require__) {
 
-const RetryHandler = __webpack_require__(3975)
+const RetryHandler = __webpack_require__(4490)
 
 module.exports = globalOpts => {
   return dispatch => {
@@ -11065,12 +11138,12 @@ module.exports = globalOpts => {
 
 
 },
-7793(__unused_rspack_module, exports, __webpack_require__) {
+6030(__unused_rspack_module, exports, __webpack_require__) {
 var __rspack_unused_export;
 
 __rspack_unused_export = ({ value: true });
 __rspack_unused_export = exports.ww = __rspack_unused_export = exports.oC = __rspack_unused_export = exports.GP = __rspack_unused_export = exports.e9 = __rspack_unused_export = exports.l5 = exports.Xc = __rspack_unused_export = exports.M$ = exports.N_ = exports.pF = __rspack_unused_export = exports.Y6 = exports.Nh = exports.CV = exports.KO = exports.XV = __rspack_unused_export = __rspack_unused_export = __rspack_unused_export = exports.J8 = exports.W4 = exports.Wg = exports.TYPE = exports.ERROR = void 0;
-const utils_1 = __webpack_require__(7445);
+const utils_1 = __webpack_require__(2326);
 // C headers
 var ERROR;
 (function (ERROR) {
@@ -11345,7 +11418,7 @@ __rspack_unused_export = {
 //# sourceMappingURL=constants.js.map
 
 },
-6499(module, __unused_rspack_exports, __webpack_require__) {
+2484(module, __unused_rspack_exports, __webpack_require__) {
 
 
 const { Buffer } = __webpack_require__(4573)
@@ -11354,7 +11427,7 @@ module.exports = Buffer.from('AGFzbQEAAAABJwdgAX8Bf2ADf39/AX9gAX8AYAJ/fwBgBH9/f3
 
 
 },
-6025(module, __unused_rspack_exports, __webpack_require__) {
+2236(module, __unused_rspack_exports, __webpack_require__) {
 
 
 const { Buffer } = __webpack_require__(4573)
@@ -11363,7 +11436,7 @@ module.exports = Buffer.from('AGFzbQEAAAABJwdgAX8Bf2ADf39/AX9gAX8AYAJ/fwBgBH9/f3
 
 
 },
-7445(__unused_rspack_module, exports) {
+2326(__unused_rspack_module, exports) {
 var __rspack_unused_export;
 
 __rspack_unused_export = ({ value: true });
@@ -11382,11 +11455,11 @@ exports.enumToMap = enumToMap;
 //# sourceMappingURL=utils.js.map
 
 },
-2838(module, __unused_rspack_exports, __webpack_require__) {
+1087(module, __unused_rspack_exports, __webpack_require__) {
 
 
-const { kClients } = __webpack_require__(642)
-const Agent = __webpack_require__(9996)
+const { kClients } = __webpack_require__(4333)
+const Agent = __webpack_require__(4303)
 const {
   kAgent,
   kMockAgentSet,
@@ -11397,14 +11470,14 @@ const {
   kGetNetConnect,
   kOptions,
   kFactory
-} = __webpack_require__(2818)
-const MockClient = __webpack_require__(1496)
-const MockPool = __webpack_require__(8597)
-const { matchValue, buildMockOptions } = __webpack_require__(8458)
-const { InvalidArgumentError, UndiciError } = __webpack_require__(1592)
-const Dispatcher = __webpack_require__(2104)
-const Pluralizer = __webpack_require__(7070)
-const PendingInterceptorsFormatter = __webpack_require__(1325)
+} = __webpack_require__(9463)
+const MockClient = __webpack_require__(8083)
+const MockPool = __webpack_require__(7818)
+const { matchValue, buildMockOptions } = __webpack_require__(3147)
+const { InvalidArgumentError, UndiciError } = __webpack_require__(1309)
+const Dispatcher = __webpack_require__(5461)
+const Pluralizer = __webpack_require__(7939)
+const PendingInterceptorsFormatter = __webpack_require__(4232)
 
 class MockAgent extends Dispatcher {
   constructor (opts) {
@@ -11546,12 +11619,12 @@ module.exports = MockAgent
 
 
 },
-1496(module, __unused_rspack_exports, __webpack_require__) {
+8083(module, __unused_rspack_exports, __webpack_require__) {
 
 
 const { promisify } = __webpack_require__(7975)
-const Client = __webpack_require__(5194)
-const { buildMockDispatch } = __webpack_require__(8458)
+const Client = __webpack_require__(2323)
+const { buildMockDispatch } = __webpack_require__(3147)
 const {
   kDispatches,
   kMockAgent,
@@ -11560,10 +11633,10 @@ const {
   kOrigin,
   kOriginalDispatch,
   kConnected
-} = __webpack_require__(2818)
-const { MockInterceptor } = __webpack_require__(2212)
-const Symbols = __webpack_require__(642)
-const { InvalidArgumentError } = __webpack_require__(1592)
+} = __webpack_require__(9463)
+const { MockInterceptor } = __webpack_require__(3157)
+const Symbols = __webpack_require__(4333)
+const { InvalidArgumentError } = __webpack_require__(1309)
 
 /**
  * MockClient provides an API that extends the Client to influence the mockDispatches.
@@ -11609,10 +11682,10 @@ module.exports = MockClient
 
 
 },
-4152(module, __unused_rspack_exports, __webpack_require__) {
+9631(module, __unused_rspack_exports, __webpack_require__) {
 
 
-const { UndiciError } = __webpack_require__(1592)
+const { UndiciError } = __webpack_require__(1309)
 
 const kMockNotMatchedError = Symbol.for('undici.error.UND_MOCK_ERR_MOCK_NOT_MATCHED')
 
@@ -11641,11 +11714,11 @@ module.exports = {
 
 
 },
-2212(module, __unused_rspack_exports, __webpack_require__) {
+3157(module, __unused_rspack_exports, __webpack_require__) {
 var __rspack_unused_export;
 
 
-const { getResponseData, buildKey, addMockDispatch } = __webpack_require__(8458)
+const { getResponseData, buildKey, addMockDispatch } = __webpack_require__(3147)
 const {
   kDispatches,
   kDispatchKey,
@@ -11653,9 +11726,9 @@ const {
   kDefaultTrailers,
   kContentLength,
   kMockDispatch
-} = __webpack_require__(2818)
-const { InvalidArgumentError } = __webpack_require__(1592)
-const { buildURL } = __webpack_require__(479)
+} = __webpack_require__(9463)
+const { InvalidArgumentError } = __webpack_require__(1309)
+const { buildURL } = __webpack_require__(1166)
 
 /**
  * Defines the scope API for an interceptor reply
@@ -11853,12 +11926,12 @@ __rspack_unused_export = MockScope
 
 
 },
-8597(module, __unused_rspack_exports, __webpack_require__) {
+7818(module, __unused_rspack_exports, __webpack_require__) {
 
 
 const { promisify } = __webpack_require__(7975)
-const Pool = __webpack_require__(2567)
-const { buildMockDispatch } = __webpack_require__(8458)
+const Pool = __webpack_require__(202)
+const { buildMockDispatch } = __webpack_require__(3147)
 const {
   kDispatches,
   kMockAgent,
@@ -11867,10 +11940,10 @@ const {
   kOrigin,
   kOriginalDispatch,
   kConnected
-} = __webpack_require__(2818)
-const { MockInterceptor } = __webpack_require__(2212)
-const Symbols = __webpack_require__(642)
-const { InvalidArgumentError } = __webpack_require__(1592)
+} = __webpack_require__(9463)
+const { MockInterceptor } = __webpack_require__(3157)
+const Symbols = __webpack_require__(4333)
+const { InvalidArgumentError } = __webpack_require__(1309)
 
 /**
  * MockPool provides an API that extends the Pool to influence the mockDispatches.
@@ -11916,7 +11989,7 @@ module.exports = MockPool
 
 
 },
-2818(module) {
+9463(module) {
 
 
 module.exports = {
@@ -11943,18 +12016,18 @@ module.exports = {
 
 
 },
-8458(module, __unused_rspack_exports, __webpack_require__) {
+3147(module, __unused_rspack_exports, __webpack_require__) {
 
 
-const { MockNotMatchedError } = __webpack_require__(4152)
+const { MockNotMatchedError } = __webpack_require__(9631)
 const {
   kDispatches,
   kMockAgent,
   kOriginalDispatch,
   kOrigin,
   kGetNetConnect
-} = __webpack_require__(2818)
-const { buildURL } = __webpack_require__(479)
+} = __webpack_require__(9463)
+const { buildURL } = __webpack_require__(1166)
 const { STATUS_CODES } = __webpack_require__(7067)
 const {
   types: {
@@ -12314,7 +12387,7 @@ module.exports = {
 
 
 },
-1325(module, __unused_rspack_exports, __webpack_require__) {
+4232(module, __unused_rspack_exports, __webpack_require__) {
 
 
 const { Transform } = __webpack_require__(7075)
@@ -12361,7 +12434,7 @@ module.exports = class PendingInterceptorsFormatter {
 
 
 },
-7070(module) {
+7939(module) {
 
 
 const singulars = {
@@ -12394,7 +12467,7 @@ module.exports = class Pluralizer {
 
 
 },
-9912(module) {
+5173(module) {
 
 
 /**
@@ -12821,18 +12894,18 @@ module.exports = {
 
 
 },
-4857(module, __unused_rspack_exports, __webpack_require__) {
+552(module, __unused_rspack_exports, __webpack_require__) {
 
 
-const { kConstruct } = __webpack_require__(1554)
-const { urlEquals, getFieldValues } = __webpack_require__(8079)
-const { kEnumerableProperty, isDisturbed } = __webpack_require__(479)
-const { webidl } = __webpack_require__(3964)
-const { Response, cloneResponse, fromInnerResponse } = __webpack_require__(198)
-const { Request, fromInnerRequest } = __webpack_require__(9684)
-const { kState } = __webpack_require__(4920)
-const { fetching } = __webpack_require__(5457)
-const { urlIsHttpHttpsScheme, createDeferredPromise, readAllBytes } = __webpack_require__(1401)
+const { kConstruct } = __webpack_require__(6691)
+const { urlEquals, getFieldValues } = __webpack_require__(1736)
+const { kEnumerableProperty, isDisturbed } = __webpack_require__(1166)
+const { webidl } = __webpack_require__(3527)
+const { Response, cloneResponse, fromInnerResponse } = __webpack_require__(7289)
+const { Request, fromInnerRequest } = __webpack_require__(2461)
+const { kState } = __webpack_require__(9441)
+const { fetching } = __webpack_require__(1504)
+const { urlIsHttpHttpsScheme, createDeferredPromise, readAllBytes } = __webpack_require__(7066)
 const assert = __webpack_require__(4589)
 
 /**
@@ -13684,13 +13757,13 @@ module.exports = {
 
 
 },
-9336(module, __unused_rspack_exports, __webpack_require__) {
+1351(module, __unused_rspack_exports, __webpack_require__) {
 
 
-const { kConstruct } = __webpack_require__(1554)
-const { Cache } = __webpack_require__(4857)
-const { webidl } = __webpack_require__(3964)
-const { kEnumerableProperty } = __webpack_require__(479)
+const { kConstruct } = __webpack_require__(6691)
+const { Cache } = __webpack_require__(552)
+const { webidl } = __webpack_require__(3527)
+const { kEnumerableProperty } = __webpack_require__(1166)
 
 class CacheStorage {
   /**
@@ -13840,21 +13913,21 @@ module.exports = {
 
 
 },
-1554(module, __unused_rspack_exports, __webpack_require__) {
+6691(module, __unused_rspack_exports, __webpack_require__) {
 
 
 module.exports = {
-  kConstruct: (__webpack_require__(642)/* .kConstruct */.kConstruct)
+  kConstruct: (__webpack_require__(4333)/* .kConstruct */.kConstruct)
 }
 
 
 },
-8079(module, __unused_rspack_exports, __webpack_require__) {
+1736(module, __unused_rspack_exports, __webpack_require__) {
 
 
 const assert = __webpack_require__(4589)
-const { URLSerializer } = __webpack_require__(4313)
-const { isValidHeaderName } = __webpack_require__(1401)
+const { URLSerializer } = __webpack_require__(1098)
+const { isValidHeaderName } = __webpack_require__(7066)
 
 /**
  * @see https://url.spec.whatwg.org/#concept-url-equals
@@ -13898,7 +13971,7 @@ module.exports = {
 
 
 },
-6027(module) {
+838(module) {
 
 
 // https://wicg.github.io/cookie-store/#cookie-maximum-attribute-value-size
@@ -13914,13 +13987,13 @@ module.exports = {
 
 
 },
-4314(module, __unused_rspack_exports, __webpack_require__) {
+4963(module, __unused_rspack_exports, __webpack_require__) {
 
 
-const { parseSetCookie } = __webpack_require__(7641)
-const { stringify } = __webpack_require__(9620)
-const { webidl } = __webpack_require__(3964)
-const { Headers } = __webpack_require__(4695)
+const { parseSetCookie } = __webpack_require__(44)
+const { stringify } = __webpack_require__(507)
+const { webidl } = __webpack_require__(3527)
+const { Headers } = __webpack_require__(402)
 
 /**
  * @typedef {Object} Cookie
@@ -14102,12 +14175,12 @@ module.exports = {
 
 
 },
-7641(module, __unused_rspack_exports, __webpack_require__) {
+44(module, __unused_rspack_exports, __webpack_require__) {
 
 
-const { maxNameValuePairSize, maxAttributeValueSize } = __webpack_require__(6027)
-const { isCTLExcludingHtab } = __webpack_require__(9620)
-const { collectASequenceOfCodePointsFast } = __webpack_require__(4313)
+const { maxNameValuePairSize, maxAttributeValueSize } = __webpack_require__(838)
+const { isCTLExcludingHtab } = __webpack_require__(507)
+const { collectASequenceOfCodePointsFast } = __webpack_require__(1098)
 const assert = __webpack_require__(4589)
 
 /**
@@ -14416,7 +14489,7 @@ module.exports = {
 
 
 },
-9620(module) {
+507(module) {
 
 
 /**
@@ -14772,11 +14845,11 @@ module.exports = {
 
 
 },
-1222(module, __unused_rspack_exports, __webpack_require__) {
+3369(module, __unused_rspack_exports, __webpack_require__) {
 
 const buffer = __webpack_require__(4573)
 const { Transform } = __webpack_require__(7075)
-const { isASCIINumber, isValidLastEventId } = __webpack_require__(1834)
+const { isASCIINumber, isValidLastEventId } = __webpack_require__(3973)
 
 /**
  * @type {number[]} BOM
@@ -15350,21 +15423,21 @@ module.exports = {
 
 
 },
-7653(module, __unused_rspack_exports, __webpack_require__) {
+6924(module, __unused_rspack_exports, __webpack_require__) {
 
 
 const { pipeline } = __webpack_require__(7075)
-const { fetching } = __webpack_require__(5457)
-const { makeRequest } = __webpack_require__(9684)
-const { webidl } = __webpack_require__(3964)
-const { EventSourceStream } = __webpack_require__(1222)
-const { parseMIMEType } = __webpack_require__(4313)
-const { createFastMessageEvent } = __webpack_require__(6081)
-const { isNetworkError } = __webpack_require__(198)
-const { delay } = __webpack_require__(1834)
-const { kEnumerableProperty } = __webpack_require__(479)
-const { environmentSettingsObject } = __webpack_require__(1401)
-const { getGlobalDispatcher } = __webpack_require__(1808)
+const { fetching } = __webpack_require__(1504)
+const { makeRequest } = __webpack_require__(2461)
+const { webidl } = __webpack_require__(3527)
+const { EventSourceStream } = __webpack_require__(3369)
+const { parseMIMEType } = __webpack_require__(1098)
+const { createFastMessageEvent } = __webpack_require__(7146)
+const { isNetworkError } = __webpack_require__(7289)
+const { delay } = __webpack_require__(3973)
+const { kEnumerableProperty } = __webpack_require__(1166)
+const { environmentSettingsObject } = __webpack_require__(7066)
+const { getGlobalDispatcher } = __webpack_require__(9507)
 
 let experimentalWarned = false
 
@@ -15837,7 +15910,7 @@ module.exports = {
 
 
 },
-1834(module) {
+3973(module) {
 
 
 /**
@@ -15878,10 +15951,10 @@ module.exports = {
 
 
 },
-8177(module, __unused_rspack_exports, __webpack_require__) {
+3526(module, __unused_rspack_exports, __webpack_require__) {
 
 
-const util = __webpack_require__(479)
+const util = __webpack_require__(1166)
 const {
   ReadableStreamFrom,
   isBlobLike,
@@ -15891,16 +15964,16 @@ const {
   fullyReadBody,
   extractMimeType,
   utf8DecodeBytes
-} = __webpack_require__(1401)
-const { FormData } = __webpack_require__(907)
-const { kState } = __webpack_require__(4920)
-const { webidl } = __webpack_require__(3964)
+} = __webpack_require__(7066)
+const { FormData } = __webpack_require__(692)
+const { kState } = __webpack_require__(9441)
+const { webidl } = __webpack_require__(3527)
 const { Blob } = __webpack_require__(4573)
 const assert = __webpack_require__(4589)
 const { isErrored, isDisturbed } = __webpack_require__(7075)
 const { isArrayBuffer } = __webpack_require__(3429)
-const { serializeAMimeType } = __webpack_require__(4313)
-const { multipartFormDataParser } = __webpack_require__(2339)
+const { serializeAMimeType } = __webpack_require__(1098)
+const { multipartFormDataParser } = __webpack_require__(1130)
 let random
 
 try {
@@ -16411,7 +16484,7 @@ module.exports = {
 
 
 },
-5704(module) {
+3205(module) {
 
 
 const corsSafeListedMethods = /** @type {const} */ (['GET', 'HEAD', 'POST'])
@@ -16539,7 +16612,7 @@ module.exports = {
 
 
 },
-4313(module, __unused_rspack_exports, __webpack_require__) {
+1098(module, __unused_rspack_exports, __webpack_require__) {
 
 
 const assert = __webpack_require__(4589)
@@ -17287,10 +17360,10 @@ module.exports = {
 
 
 },
-9168(module, __unused_rspack_exports, __webpack_require__) {
+2459(module, __unused_rspack_exports, __webpack_require__) {
 
 
-const { kConnected, kSize } = __webpack_require__(642)
+const { kConnected, kSize } = __webpack_require__(4333)
 
 class CompatWeakRef {
   constructor (value) {
@@ -17337,12 +17410,12 @@ module.exports = function () {
 
 
 },
-3299(module, __unused_rspack_exports, __webpack_require__) {
+4032(module, __unused_rspack_exports, __webpack_require__) {
 
 
 const { Blob, File } = __webpack_require__(4573)
-const { kState } = __webpack_require__(4920)
-const { webidl } = __webpack_require__(3964)
+const { kState } = __webpack_require__(9441)
+const { webidl } = __webpack_require__(3527)
 
 // TODO(@KhafraDev): remove
 class FileLike {
@@ -17467,14 +17540,14 @@ module.exports = { FileLike, isFileLike }
 
 
 },
-2339(module, __unused_rspack_exports, __webpack_require__) {
+1130(module, __unused_rspack_exports, __webpack_require__) {
 
 
-const { isUSVString, bufferToLowerCasedHeaderName } = __webpack_require__(479)
-const { utf8DecodeBytes } = __webpack_require__(1401)
-const { HTTP_TOKEN_CODEPOINTS, isomorphicDecode } = __webpack_require__(4313)
-const { isFileLike } = __webpack_require__(3299)
-const { makeEntry } = __webpack_require__(907)
+const { isUSVString, bufferToLowerCasedHeaderName } = __webpack_require__(1166)
+const { utf8DecodeBytes } = __webpack_require__(7066)
+const { HTTP_TOKEN_CODEPOINTS, isomorphicDecode } = __webpack_require__(1098)
+const { isFileLike } = __webpack_require__(4032)
+const { makeEntry } = __webpack_require__(692)
 const assert = __webpack_require__(4589)
 const { File: NodeFile } = __webpack_require__(4573)
 
@@ -17945,14 +18018,14 @@ module.exports = {
 
 
 },
-907(module, __unused_rspack_exports, __webpack_require__) {
+692(module, __unused_rspack_exports, __webpack_require__) {
 
 
-const { isBlobLike, iteratorMixin } = __webpack_require__(1401)
-const { kState } = __webpack_require__(4920)
-const { kEnumerableProperty } = __webpack_require__(479)
-const { FileLike, isFileLike } = __webpack_require__(3299)
-const { webidl } = __webpack_require__(3964)
+const { isBlobLike, iteratorMixin } = __webpack_require__(7066)
+const { kState } = __webpack_require__(9441)
+const { kEnumerableProperty } = __webpack_require__(1166)
+const { FileLike, isFileLike } = __webpack_require__(4032)
+const { webidl } = __webpack_require__(3527)
 const { File: NativeFile } = __webpack_require__(4573)
 const nodeUtil = __webpack_require__(7975)
 
@@ -18201,7 +18274,7 @@ module.exports = { FormData, makeEntry }
 
 
 },
-4222(module) {
+6777(module) {
 
 
 // In case of breaking changes, increase the version
@@ -18245,19 +18318,19 @@ module.exports = {
 
 
 },
-4695(module, __unused_rspack_exports, __webpack_require__) {
+402(module, __unused_rspack_exports, __webpack_require__) {
 // https://github.com/Ethan-Arrowood/undici-fetch
 
 
 
-const { kConstruct } = __webpack_require__(642)
-const { kEnumerableProperty } = __webpack_require__(479)
+const { kConstruct } = __webpack_require__(4333)
+const { kEnumerableProperty } = __webpack_require__(1166)
 const {
   iteratorMixin,
   isValidHeaderName,
   isValidHeaderValue
-} = __webpack_require__(1401)
-const { webidl } = __webpack_require__(3964)
+} = __webpack_require__(7066)
+const { webidl } = __webpack_require__(3527)
 const assert = __webpack_require__(4589)
 const util = __webpack_require__(7975)
 
@@ -18936,7 +19009,7 @@ module.exports = {
 
 
 },
-5457(module, __unused_rspack_exports, __webpack_require__) {
+1504(module, __unused_rspack_exports, __webpack_require__) {
 // https://github.com/Ethan-Arrowood/undici-fetch
 
 
@@ -18947,9 +19020,9 @@ const {
   filterResponse,
   makeResponse,
   fromInnerResponse
-} = __webpack_require__(198)
-const { HeadersList } = __webpack_require__(4695)
-const { Request, cloneRequest } = __webpack_require__(9684)
+} = __webpack_require__(7289)
+const { HeadersList } = __webpack_require__(402)
+const { Request, cloneRequest } = __webpack_require__(2461)
 const zlib = __webpack_require__(8522)
 const {
   bytesMatch,
@@ -18985,23 +19058,23 @@ const {
   buildContentRange,
   createInflate,
   extractMimeType
-} = __webpack_require__(1401)
-const { kState, kDispatcher } = __webpack_require__(4920)
+} = __webpack_require__(7066)
+const { kState, kDispatcher } = __webpack_require__(9441)
 const assert = __webpack_require__(4589)
-const { safelyExtractBody, extractBody } = __webpack_require__(8177)
+const { safelyExtractBody, extractBody } = __webpack_require__(3526)
 const {
   redirectStatusSet,
   nullBodyStatus,
   safeMethodsSet,
   requestBodyHeader,
   subresourceSet
-} = __webpack_require__(5704)
+} = __webpack_require__(3205)
 const EE = __webpack_require__(8474)
 const { Readable, pipeline, finished } = __webpack_require__(7075)
-const { addAbortListener, isErrored, isReadable, bufferToLowerCasedHeaderName } = __webpack_require__(479)
-const { dataURLProcessor, serializeAMimeType, minimizeSupportedMimeType } = __webpack_require__(4313)
-const { getGlobalDispatcher } = __webpack_require__(1808)
-const { webidl } = __webpack_require__(3964)
+const { addAbortListener, isErrored, isReadable, bufferToLowerCasedHeaderName } = __webpack_require__(1166)
+const { dataURLProcessor, serializeAMimeType, minimizeSupportedMimeType } = __webpack_require__(1098)
+const { getGlobalDispatcher } = __webpack_require__(9507)
+const { webidl } = __webpack_require__(3527)
 const { STATUS_CODES } = __webpack_require__(7067)
 const GET_OR_HEAD = ['GET', 'HEAD']
 
@@ -21210,21 +21283,21 @@ module.exports = {
 
 
 },
-9684(module, __unused_rspack_exports, __webpack_require__) {
+2461(module, __unused_rspack_exports, __webpack_require__) {
 /* globals AbortController */
 
 
 
-const { extractBody, mixinBody, cloneBody, bodyUnusable } = __webpack_require__(8177)
-const { Headers, fill: fillHeaders, HeadersList, setHeadersGuard, getHeadersGuard, setHeadersList, getHeadersList } = __webpack_require__(4695)
-const { FinalizationRegistry } = __webpack_require__(9168)()
-const util = __webpack_require__(479)
+const { extractBody, mixinBody, cloneBody, bodyUnusable } = __webpack_require__(3526)
+const { Headers, fill: fillHeaders, HeadersList, setHeadersGuard, getHeadersGuard, setHeadersList, getHeadersList } = __webpack_require__(402)
+const { FinalizationRegistry } = __webpack_require__(2459)()
+const util = __webpack_require__(1166)
 const nodeUtil = __webpack_require__(7975)
 const {
   isValidHTTPToken,
   sameOrigin,
   environmentSettingsObject
-} = __webpack_require__(1401)
+} = __webpack_require__(7066)
 const {
   forbiddenMethodsSet,
   corsSafeListedMethodsSet,
@@ -21234,12 +21307,12 @@ const {
   requestCredentials,
   requestCache,
   requestDuplex
-} = __webpack_require__(5704)
+} = __webpack_require__(3205)
 const { kEnumerableProperty, normalizedMethodRecordsBase, normalizedMethodRecords } = util
-const { kHeaders, kSignal, kState, kDispatcher } = __webpack_require__(4920)
-const { webidl } = __webpack_require__(3964)
-const { URLSerializer } = __webpack_require__(4313)
-const { kConstruct } = __webpack_require__(642)
+const { kHeaders, kSignal, kState, kDispatcher } = __webpack_require__(9441)
+const { webidl } = __webpack_require__(3527)
+const { URLSerializer } = __webpack_require__(1098)
+const { kConstruct } = __webpack_require__(4333)
 const assert = __webpack_require__(4589)
 const { getMaxListeners, setMaxListeners, getEventListeners, defaultMaxListeners } = __webpack_require__(8474)
 
@@ -22251,12 +22324,12 @@ module.exports = { Request, makeRequest, fromInnerRequest, cloneRequest }
 
 
 },
-198(module, __unused_rspack_exports, __webpack_require__) {
+7289(module, __unused_rspack_exports, __webpack_require__) {
 
 
-const { Headers, HeadersList, fill, getHeadersGuard, setHeadersGuard, setHeadersList } = __webpack_require__(4695)
-const { extractBody, cloneBody, mixinBody, hasFinalizationRegistry, streamRegistry, bodyUnusable } = __webpack_require__(8177)
-const util = __webpack_require__(479)
+const { Headers, HeadersList, fill, getHeadersGuard, setHeadersGuard, setHeadersList } = __webpack_require__(402)
+const { extractBody, cloneBody, mixinBody, hasFinalizationRegistry, streamRegistry, bodyUnusable } = __webpack_require__(3526)
+const util = __webpack_require__(1166)
 const nodeUtil = __webpack_require__(7975)
 const { kEnumerableProperty } = util
 const {
@@ -22268,16 +22341,16 @@ const {
   isErrorLike,
   isomorphicEncode,
   environmentSettingsObject: relevantRealm
-} = __webpack_require__(1401)
+} = __webpack_require__(7066)
 const {
   redirectStatusSet,
   nullBodyStatus
-} = __webpack_require__(5704)
-const { kState, kHeaders } = __webpack_require__(4920)
-const { webidl } = __webpack_require__(3964)
-const { FormData } = __webpack_require__(907)
-const { URLSerializer } = __webpack_require__(4313)
-const { kConstruct } = __webpack_require__(642)
+} = __webpack_require__(3205)
+const { kState, kHeaders } = __webpack_require__(9441)
+const { webidl } = __webpack_require__(3527)
+const { FormData } = __webpack_require__(692)
+const { URLSerializer } = __webpack_require__(1098)
+const { kConstruct } = __webpack_require__(4333)
 const assert = __webpack_require__(4589)
 const { types } = __webpack_require__(7975)
 
@@ -22865,7 +22938,7 @@ module.exports = {
 
 
 },
-4920(module) {
+9441(module) {
 
 
 module.exports = {
@@ -22878,19 +22951,19 @@ module.exports = {
 
 
 },
-1401(module, __unused_rspack_exports, __webpack_require__) {
+7066(module, __unused_rspack_exports, __webpack_require__) {
 
 
 const { Transform } = __webpack_require__(7075)
 const zlib = __webpack_require__(8522)
-const { redirectStatusSet, referrerPolicySet: referrerPolicyTokens, badPortsSet } = __webpack_require__(5704)
-const { getGlobalOrigin } = __webpack_require__(4222)
-const { collectASequenceOfCodePoints, collectAnHTTPQuotedString, removeChars, parseMIMEType } = __webpack_require__(4313)
+const { redirectStatusSet, referrerPolicySet: referrerPolicyTokens, badPortsSet } = __webpack_require__(3205)
+const { getGlobalOrigin } = __webpack_require__(6777)
+const { collectASequenceOfCodePoints, collectAnHTTPQuotedString, removeChars, parseMIMEType } = __webpack_require__(1098)
 const { performance } = __webpack_require__(643)
-const { isBlobLike, ReadableStreamFrom, isValidHTTPToken, normalizedMethodRecordsBase } = __webpack_require__(479)
+const { isBlobLike, ReadableStreamFrom, isValidHTTPToken, normalizedMethodRecordsBase } = __webpack_require__(1166)
 const assert = __webpack_require__(4589)
 const { isUint8Array } = __webpack_require__(3429)
-const { webidl } = __webpack_require__(3964)
+const { webidl } = __webpack_require__(3527)
 
 let supportedHashes = []
 
@@ -24514,12 +24587,12 @@ module.exports = {
 
 
 },
-3964(module, __unused_rspack_exports, __webpack_require__) {
+3527(module, __unused_rspack_exports, __webpack_require__) {
 
 
 const { types, inspect } = __webpack_require__(7975)
 const { markAsUncloneable } = __webpack_require__(5919)
-const { toUSVString } = __webpack_require__(479)
+const { toUSVString } = __webpack_require__(1166)
 
 /** @type {import('../../../types/webidl').Webidl} */
 const webidl = {}
@@ -25213,7 +25286,7 @@ module.exports = {
 
 
 },
-4130(module) {
+5009(module) {
 
 
 /**
@@ -25507,23 +25580,23 @@ module.exports = {
 
 
 },
-5414(module, __unused_rspack_exports, __webpack_require__) {
+2437(module, __unused_rspack_exports, __webpack_require__) {
 
 
 const {
   staticPropertyDescriptors,
   readOperation,
   fireAProgressEvent
-} = __webpack_require__(3399)
+} = __webpack_require__(8976)
 const {
   kState,
   kError,
   kResult,
   kEvents,
   kAborted
-} = __webpack_require__(5386)
-const { webidl } = __webpack_require__(3964)
-const { kEnumerableProperty } = __webpack_require__(479)
+} = __webpack_require__(2347)
+const { webidl } = __webpack_require__(3527)
+const { kEnumerableProperty } = __webpack_require__(1166)
 
 class FileReader extends EventTarget {
   constructor () {
@@ -25855,10 +25928,10 @@ module.exports = {
 
 
 },
-1646(module, __unused_rspack_exports, __webpack_require__) {
+2871(module, __unused_rspack_exports, __webpack_require__) {
 
 
-const { webidl } = __webpack_require__(3964)
+const { webidl } = __webpack_require__(3527)
 
 const kState = Symbol('ProgressEvent state')
 
@@ -25937,7 +26010,7 @@ module.exports = {
 
 
 },
-5386(module) {
+2347(module) {
 
 
 module.exports = {
@@ -25951,7 +26024,7 @@ module.exports = {
 
 
 },
-3399(module, __unused_rspack_exports, __webpack_require__) {
+8976(module, __unused_rspack_exports, __webpack_require__) {
 
 
 const {
@@ -25960,10 +26033,10 @@ const {
   kResult,
   kAborted,
   kLastProgressEventFired
-} = __webpack_require__(5386)
-const { ProgressEvent } = __webpack_require__(1646)
-const { getEncoding } = __webpack_require__(4130)
-const { serializeAMimeType, parseMIMEType } = __webpack_require__(4313)
+} = __webpack_require__(2347)
+const { ProgressEvent } = __webpack_require__(2871)
+const { getEncoding } = __webpack_require__(5009)
+const { serializeAMimeType, parseMIMEType } = __webpack_require__(1098)
 const { types } = __webpack_require__(7975)
 const { StringDecoder } = __webpack_require__(3193)
 const { btoa } = __webpack_require__(4573)
@@ -26346,25 +26419,25 @@ module.exports = {
 
 
 },
-5496(module, __unused_rspack_exports, __webpack_require__) {
+8359(module, __unused_rspack_exports, __webpack_require__) {
 
 
-const { uid, states, sentCloseFrameState, emptyBuffer, opcodes } = __webpack_require__(4392)
+const { uid, states, sentCloseFrameState, emptyBuffer, opcodes } = __webpack_require__(7054)
 const {
   kReadyState,
   kSentClose,
   kByteParser,
   kReceivedClose,
   kResponse
-} = __webpack_require__(359)
-const { fireEvent, failWebsocketConnection, isClosing, isClosed, isEstablished, parseExtensions } = __webpack_require__(5812)
-const { channels } = __webpack_require__(5031)
-const { CloseEvent } = __webpack_require__(6081)
-const { makeRequest } = __webpack_require__(9684)
-const { fetching } = __webpack_require__(5457)
-const { Headers, getHeadersList } = __webpack_require__(4695)
-const { getDecodeSplit } = __webpack_require__(1401)
-const { WebsocketFrameSend } = __webpack_require__(1759)
+} = __webpack_require__(9870)
+const { fireEvent, failWebsocketConnection, isConnecting, isClosing, isClosed, isEstablished, parseExtensions } = __webpack_require__(3024)
+const { channels } = __webpack_require__(944)
+const { CloseEvent } = __webpack_require__(7146)
+const { makeRequest } = __webpack_require__(2461)
+const { fetching } = __webpack_require__(1504)
+const { Headers, getHeadersList } = __webpack_require__(402)
+const { getDecodeSplit } = __webpack_require__(7066)
+const { WebsocketFrameSend } = __webpack_require__(2166)
 
 /** @type {import('crypto')} */
 let crypto
@@ -26456,7 +26529,10 @@ function establishWebSocketConnection (url, protocols, client, ws, onEstablish, 
       // 1. If response is a network error or its status is not 101,
       //    fail the WebSocket connection.
       if (response.type === 'error' || response.status !== 101) {
-        failWebsocketConnection(ws, 'Received network error or non-101 status code.')
+        // close() aborts the fetch after it has already failed the connection.
+        if (isConnecting(ws)) {
+          failWebsocketConnection(ws, 'Received network error or non-101 status code.')
+        }
         return
       }
 
@@ -26721,7 +26797,7 @@ module.exports = {
 
 
 },
-4392(module) {
+7054(module) {
 
 
 // This is a Globally Unique Identifier unique used
@@ -26791,12 +26867,12 @@ module.exports = {
 
 
 },
-6081(module, __unused_rspack_exports, __webpack_require__) {
+7146(module, __unused_rspack_exports, __webpack_require__) {
 
 
-const { webidl } = __webpack_require__(3964)
-const { kEnumerableProperty } = __webpack_require__(479)
-const { kConstruct } = __webpack_require__(642)
+const { webidl } = __webpack_require__(3527)
+const { kEnumerableProperty } = __webpack_require__(1166)
+const { kConstruct } = __webpack_require__(4333)
 const { MessagePort } = __webpack_require__(5919)
 
 /**
@@ -27124,10 +27200,10 @@ module.exports = {
 
 
 },
-1759(module, __unused_rspack_exports, __webpack_require__) {
+2166(module, __unused_rspack_exports, __webpack_require__) {
 
 
-const { maxUnsigned16Bit } = __webpack_require__(4392)
+const { maxUnsigned16Bit } = __webpack_require__(7054)
 
 const BUFFER_SIZE = 16386
 
@@ -27224,12 +27300,12 @@ module.exports = {
 
 
 },
-3716(module, __unused_rspack_exports, __webpack_require__) {
+3107(module, __unused_rspack_exports, __webpack_require__) {
 
 
 const { createInflateRaw, Z_DEFAULT_WINDOWBITS } = __webpack_require__(8522)
-const { isValidClientWindowBits } = __webpack_require__(5812)
-const { MessageSizeExceededError } = __webpack_require__(1592)
+const { isValidClientWindowBits } = __webpack_require__(3024)
+const { MessageSizeExceededError } = __webpack_require__(1309)
 
 const tail = Buffer.from([0x00, 0x00, 0xff, 0xff])
 const kBuffer = Symbol('kBuffer')
@@ -27333,14 +27409,14 @@ module.exports = { PerMessageDeflate }
 
 
 },
-7817(module, __unused_rspack_exports, __webpack_require__) {
+1542(module, __unused_rspack_exports, __webpack_require__) {
 
 
 const { Writable } = __webpack_require__(7075)
 const assert = __webpack_require__(4589)
-const { parserStates, opcodes, states, emptyBuffer, sentCloseFrameState } = __webpack_require__(4392)
-const { kReadyState, kSentClose, kResponse, kReceivedClose } = __webpack_require__(359)
-const { channels } = __webpack_require__(5031)
+const { parserStates, opcodes, states, emptyBuffer, sentCloseFrameState } = __webpack_require__(7054)
+const { kReadyState, kSentClose, kResponse, kReceivedClose } = __webpack_require__(9870)
+const { channels } = __webpack_require__(944)
 const {
   isValidStatusCode,
   isValidOpcode,
@@ -27350,11 +27426,11 @@ const {
   isControlFrame,
   isTextBinaryFrame,
   isContinuationFrame
-} = __webpack_require__(5812)
-const { WebsocketFrameSend } = __webpack_require__(1759)
-const { closeWebSocketConnection } = __webpack_require__(5496)
-const { PerMessageDeflate } = __webpack_require__(3716)
-const { MessageSizeExceededError } = __webpack_require__(1592)
+} = __webpack_require__(3024)
+const { WebsocketFrameSend } = __webpack_require__(2166)
+const { closeWebSocketConnection } = __webpack_require__(8359)
+const { PerMessageDeflate } = __webpack_require__(3107)
+const { MessageSizeExceededError } = __webpack_require__(1309)
 
 function failWebsocketConnectionWithCode (ws, code, reason) {
   closeWebSocketConnection(ws, code, reason, Buffer.byteLength(reason))
@@ -27864,12 +27940,12 @@ module.exports = {
 
 
 },
-8825(module, __unused_rspack_exports, __webpack_require__) {
+2058(module, __unused_rspack_exports, __webpack_require__) {
 
 
-const { WebsocketFrameSend } = __webpack_require__(1759)
-const { opcodes, sendHints } = __webpack_require__(4392)
-const FixedQueue = __webpack_require__(5453)
+const { WebsocketFrameSend } = __webpack_require__(2166)
+const { opcodes, sendHints } = __webpack_require__(7054)
+const FixedQueue = __webpack_require__(6362)
 
 /** @type {typeof Uint8Array} */
 const FastBuffer = Buffer[Symbol.species]
@@ -27972,7 +28048,7 @@ module.exports = { SendQueue }
 
 
 },
-359(module) {
+9870(module) {
 
 
 module.exports = {
@@ -27988,14 +28064,14 @@ module.exports = {
 
 
 },
-5812(module, __unused_rspack_exports, __webpack_require__) {
+3024(module, __unused_rspack_exports, __webpack_require__) {
 
 
-const { kReadyState, kController, kResponse, kBinaryType, kWebSocketURL } = __webpack_require__(359)
-const { states, opcodes } = __webpack_require__(4392)
-const { ErrorEvent, createFastMessageEvent } = __webpack_require__(6081)
+const { kReadyState, kController, kResponse, kBinaryType, kWebSocketURL } = __webpack_require__(9870)
+const { states, opcodes } = __webpack_require__(7054)
+const { ErrorEvent, CloseEvent, createFastMessageEvent } = __webpack_require__(7146)
 const { isUtf8 } = __webpack_require__(4573)
-const { collectASequenceOfCodePointsFast, removeHTTPWhitespace } = __webpack_require__(4313)
+const { collectASequenceOfCodePointsFast, removeHTTPWhitespace } = __webpack_require__(1098)
 
 /* globals Blob */
 
@@ -28193,11 +28269,26 @@ function failWebsocketConnection (ws, reason) {
     response.socket.destroy()
   }
 
+  // A connection that was never established has no socket close listener,
+  // so the connection is closed here instead of in onSocketClose.
+  const wasConnecting = isConnecting(ws)
+
+  if (wasConnecting) {
+    ws[kReadyState] = states.CLOSED
+  }
+
   if (reason) {
     // TODO: process.nextTick
     fireEvent('error', ws, (type, init) => new ErrorEvent(type, init), {
       error: new Error(reason),
       message: reason
+    })
+  }
+
+  if (wasConnecting) {
+    fireEvent('close', ws, (type, init) => new CloseEvent(type, init), {
+      wasClean: false,
+      code: 1006
     })
   }
 }
@@ -28314,13 +28405,13 @@ module.exports = {
 
 
 },
-7125(module, __unused_rspack_exports, __webpack_require__) {
+2476(module, __unused_rspack_exports, __webpack_require__) {
 
 
-const { webidl } = __webpack_require__(3964)
-const { URLSerializer } = __webpack_require__(4313)
-const { environmentSettingsObject } = __webpack_require__(1401)
-const { staticPropertyDescriptors, states, sentCloseFrameState, sendHints } = __webpack_require__(4392)
+const { webidl } = __webpack_require__(3527)
+const { URLSerializer } = __webpack_require__(1098)
+const { environmentSettingsObject } = __webpack_require__(7066)
+const { staticPropertyDescriptors, states, sentCloseFrameState, sendHints } = __webpack_require__(7054)
 const {
   kWebSocketURL,
   kReadyState,
@@ -28329,21 +28420,21 @@ const {
   kResponse,
   kSentClose,
   kByteParser
-} = __webpack_require__(359)
+} = __webpack_require__(9870)
 const {
   isConnecting,
   isEstablished,
   isClosing,
   isValidSubprotocol,
   fireEvent
-} = __webpack_require__(5812)
-const { establishWebSocketConnection, closeWebSocketConnection } = __webpack_require__(5496)
-const { ByteParser } = __webpack_require__(7817)
-const { kEnumerableProperty, isBlobLike } = __webpack_require__(479)
-const { getGlobalDispatcher } = __webpack_require__(1808)
+} = __webpack_require__(3024)
+const { establishWebSocketConnection, closeWebSocketConnection } = __webpack_require__(8359)
+const { ByteParser } = __webpack_require__(1542)
+const { kEnumerableProperty, isBlobLike } = __webpack_require__(1166)
+const { getGlobalDispatcher } = __webpack_require__(9507)
 const { types } = __webpack_require__(7975)
-const { ErrorEvent, CloseEvent } = __webpack_require__(6081)
-const { SendQueue } = __webpack_require__(8825)
+const { ErrorEvent, CloseEvent } = __webpack_require__(7146)
+const { SendQueue } = __webpack_require__(2058)
 
 // https://websockets.spec.whatwg.org/#interface-definition
 class WebSocket extends EventTarget {
@@ -29346,8 +29437,8 @@ class DecodedURL extends URL {
 //# sourceMappingURL=proxy.js.map
 // EXTERNAL MODULE: ./node_modules/.pnpm/tunnel@0.0.6/node_modules/tunnel/index.js
 var node_modules_tunnel = __webpack_require__(23);
-// EXTERNAL MODULE: ./node_modules/.pnpm/undici@6.29.1/node_modules/undici/index.js
-var undici = __webpack_require__(7279);
+// EXTERNAL MODULE: ./node_modules/.pnpm/undici@6.29.2/node_modules/undici/index.js
+var undici = __webpack_require__(2554);
 ;// CONCATENATED MODULE: ./node_modules/.pnpm/@actions+http-client@4.0.1/node_modules/@actions/http-client/lib/index.js
 /* eslint-disable @typescript-eslint/no-explicit-any */
 var __awaiter = (undefined && undefined.__awaiter) || function (thisArg, _arguments, P, generator) {
@@ -32291,7 +32382,7 @@ function Collection() {
 
 /* export default */ const before_after_hook = ({ Singular, Collection });
 
-;// CONCATENATED MODULE: ./node_modules/.pnpm/@octokit+endpoint@11.0.5/node_modules/@octokit/endpoint/dist-bundle/index.js
+;// CONCATENATED MODULE: ./node_modules/.pnpm/@octokit+endpoint@11.0.6/node_modules/@octokit/endpoint/dist-bundle/index.js
 // pkg/dist-src/defaults.js
 
 
@@ -32526,7 +32617,9 @@ function expand(template, context) {
         }
         expression.split(/,/g).forEach(function(variable) {
           var tmp = /([^:\*]*)(?::(\d+)|(\*))?/.exec(variable);
-          values.push(getValues(context, operator, tmp[1], tmp[2] || tmp[3]));
+          values.push(
+            ...getValues(context, operator, tmp[1], tmp[2] || tmp[3])
+          );
         });
         if (operator && operator !== "+") {
           var separator = ",";
@@ -32929,7 +33022,7 @@ function unescapeQuotedPairs(str, start, end) {
     return result + str.slice(start, end);
 }
 //# sourceMappingURL=index.js.map
-;// CONCATENATED MODULE: ./node_modules/.pnpm/json-with-bigint@3.5.12/node_modules/json-with-bigint/json-with-bigint.js
+;// CONCATENATED MODULE: ./node_modules/.pnpm/json-with-bigint@3.5.13/node_modules/json-with-bigint/json-with-bigint.js
 const intRegex = /^-?\d+$/;
 const noiseValue = /^-?\d+n+$/; // Noise - strings that match the custom format before being converted to it
 const originalStringify = JSON.stringify;
@@ -32960,10 +33053,39 @@ const isUnstringifiable = (val) =>
  * @returns {boolean} True if the value is a RawJSON instance.
  */
 const isRawJSON = (val) =>
-  val !== null &&
-  typeof val === "object" &&
-  val.constructor &&
-  val.constructor.name === "RawJSON";
+  typeof JSON.isRawJSON === "function" && JSON.isRawJSON(val);
+
+/**
+ * Decodes custom-format BigInt strings and unescapes noise strings.
+ *
+ * @param {any} value Candidate value to decode.
+ * @returns {any} Converted BigInt, unescaped noise string, or original value.
+ */
+const decodeMarkedString = (value) => {
+  if (typeof value !== "string") return value;
+
+  if (customFormat.test(value)) return BigInt(value.slice(0, -1));
+
+  if (noiseValue.test(value)) return value.slice(0, -1);
+
+  return value;
+};
+
+/**
+ * Invokes a user reviver function if provided, preserving receiver and arguments.
+ *
+ * @param {Reviver | undefined} reviver Custom reviver callback.
+ * @param {any} thisArg Receiver value (`this`) for the callback.
+ * @param {string | number | undefined} key Current property key or array index.
+ * @param {any} value Current value.
+ * @param {{ source: string }} [context] Native JSON.parse reviver context when available.
+ * @returns {any} Transformed value or original value when reviver is absent.
+ */
+const applyUserReviver = (reviver, thisArg, key, value, context) => {
+  if (typeof reviver !== "function") return value;
+
+  return reviver.call(thisArg, key, value, context);
+};
 
 /**
  * Iteratively converts a JS value to a JSON string.
@@ -32988,10 +33110,11 @@ const stringifyIteratively = (rootValue, replacer, spaceParam) => {
   const propertyList = Array.isArray(replacer)
     ? new Set(replacer.map(String))
     : null;
+  const supportsRawJSON = "rawJSON" in JSON;
 
   /**
-   * Prepares a value for stringification by resolving toJSON, handling BigInts,
-   * applying custom replacers, and unwrapping primitive objects.
+   * Prepares a value for stringification by resolving toJSON, applying custom replacers,
+   * handling BigInts/noise strings, and unwrapping primitive objects.
    *
    * @param {object|Array} parent The parent object or array holding the value.
    * @param {string} key The key associated with the value.
@@ -33004,20 +33127,6 @@ const stringifyIteratively = (rootValue, replacer, spaceParam) => {
 
     if (hasToJSON) {
       val = val.toJSON(key);
-    }
-
-    const isNoise = typeof val === "string" && noiseValue.test(val);
-
-    if (isNoise) return val + "n";
-
-    const isBigInt = typeof val === "bigint";
-
-    if (isBigInt) {
-      const supportsRawJSON = "rawJSON" in JSON;
-
-      if (supportsRawJSON) return JSON.rawJSON(val.toString());
-
-      return val.toString() + "n";
     }
 
     if (isFunctionReplacer) {
@@ -33035,6 +33144,16 @@ const stringifyIteratively = (rootValue, replacer, spaceParam) => {
       if (isPrimitiveWrapper) {
         val = val.valueOf();
       }
+    }
+
+    if (!supportsRawJSON && typeof val === "string" && noiseValue.test(val)) {
+      return val + "n";
+    }
+
+    if (typeof val === "bigint") {
+      if (supportsRawJSON) return JSON.rawJSON(val.toString());
+
+      return val.toString() + "n";
     }
 
     return val;
@@ -33201,6 +33320,49 @@ const stringifyIteratively = (rootValue, replacer, spaceParam) => {
 };
 
 /**
+ * Builds a native JSON.stringify replacer callback that filters object keys by allowlist,
+ * invokes custom replacers on original values, marks noise strings, and maps BigInts.
+ *
+ * @param {Replacer | Array<string | number> | null | undefined} replacer User replacer function or property allowlist.
+ * @param {(val: bigint) => any} mapBigInt Mapper converting BigInt values to JSON.rawJSON or suffixed strings.
+ * @param {boolean} markNoise Whether to append an extra `"n"` to noise strings for fallback unescaping.
+ * @returns {(this: any, key: string, val: any) => any} Replacer callback for native JSON.stringify.
+ */
+const createStringifyReplacer = (replacer, mapBigInt, markNoise) => {
+  const isFunctionReplacer = typeof replacer === "function";
+  const propertyList = Array.isArray(replacer)
+    ? new Set(replacer.map(String))
+    : null;
+
+  return function (key, val) {
+    const isTopLevel = key === "";
+    const isPlainHolderObject =
+      typeof this === "object" && this !== null && !Array.isArray(this);
+    const isFilteredKey =
+      !isTopLevel &&
+      propertyList !== null &&
+      isPlainHolderObject &&
+      !propertyList.has(String(key));
+
+    if (isFilteredKey) return undefined;
+
+    if (isFunctionReplacer) {
+      val = replacer.call(this, key, val);
+    }
+
+    if (markNoise && typeof val === "string" && noiseValue.test(val)) {
+      return val + "n";
+    }
+
+    if (typeof val === "bigint") {
+      return mapBigInt(val);
+    }
+
+    return val;
+  };
+};
+
+/**
  * Converts a JavaScript value to a JSON string.
  *
  * Supports serialization of BigInt values using two strategies:
@@ -33224,46 +33386,23 @@ const JSONStringify = (value, replacer, space) => {
     if (supportsRawJSON) {
       return originalStringify(
         value,
-        (key, val) => {
-          if (typeof val === "bigint") return JSON.rawJSON(val.toString());
-
-          const hasFunctionReplacer = typeof replacer === "function";
-
-          if (hasFunctionReplacer) return replacer(key, val);
-
-          const isKeyInArrayReplacer =
-            Array.isArray(replacer) && replacer.includes(key);
-
-          if (isKeyInArrayReplacer) return val;
-
-          return val;
-        },
+        createStringifyReplacer(
+          replacer,
+          (val) => JSON.rawJSON(val.toString()),
+          false,
+        ),
         space,
       );
     }
 
-    if (!value) return originalStringify(value, replacer, space);
+    // `0n` is falsy but must go through the BigInt path
+    if (!value && typeof value !== "bigint") {
+      return originalStringify(value, replacer, space);
+    }
 
     const convertedToCustomJSON = originalStringify(
       value,
-      (key, val) => {
-        const isNoise = typeof val === "string" && noiseValue.test(val);
-
-        if (isNoise) return val.toString() + "n"; // Mark noise values with additional "n" to offset the deletion of one "n" during the processing
-
-        if (typeof val === "bigint") return val.toString() + "n";
-
-        const hasFunctionReplacer = typeof replacer === "function";
-
-        if (hasFunctionReplacer) return replacer(key, val);
-
-        const isKeyInArrayReplacer =
-          Array.isArray(replacer) && replacer.includes(key);
-
-        if (isKeyInArrayReplacer) return val;
-
-        return val;
-      },
+      createStringifyReplacer(replacer, (val) => val.toString() + "n", true),
       space,
     );
 
@@ -33272,9 +33411,7 @@ const JSONStringify = (value, replacer, space) => {
       "$1$2$3",
     ); // Delete one "n" off the end of every BigInt value
 
-    const denoisedJSON = processedJSON.replace(noiseStringify, "$1$2$3"); // Remove one "n" off the end of every noisy string
-
-    return denoisedJSON;
+    return processedJSON.replace(noiseStringify, "$1$2$3"); // Remove one "n" off the end of every noisy string
   } catch (error) {
     if (error instanceof RangeError) {
       const convertedJSON = stringifyIteratively(value, replacer, space);
@@ -33336,20 +33473,15 @@ const isContextSourceSupported = () => {
  * @param {Reviver} [userReviver] User's custom reviver function.
  * @returns {any} The transformed value.
  */
-const convertMarkedBigIntsReviver = (key, value, context, userReviver) => {
-  const isCustomFormatBigInt =
-    typeof value === "string" && customFormat.test(value);
+const convertMarkedBigIntsReviver = function (
+  key,
+  value,
+  context,
+  userReviver,
+) {
+  value = decodeMarkedString(value);
 
-  if (isCustomFormatBigInt) return BigInt(value.slice(0, -1));
-
-  const isNoiseValue = typeof value === "string" && noiseValue.test(value);
-  if (isNoiseValue) return value.slice(0, -1);
-
-  const hasUserReviver = typeof userReviver === "function";
-
-  if (!hasUserReviver) return value;
-
-  return userReviver(key, value, context);
+  return applyUserReviver(userReviver, this, key, value, context);
 };
 
 /**
@@ -33364,21 +33496,19 @@ const convertMarkedBigIntsReviver = (key, value, context, userReviver) => {
  * @returns {any} Parsed JavaScript value.
  */
 const JSONParseV2 = (text, reviver) => {
-  return JSON.parse(text, (key, value, context) => {
+  return JSON.parse(text, function (key, value, context) {
     const isNumber = typeof value === "number";
-    const isOutOfBounds =
-      value > Number.MAX_SAFE_INTEGER || value < Number.MIN_SAFE_INTEGER;
-    const isBigNumber = isNumber && isOutOfBounds;
-    const isInt = context && intRegex.test(context.source);
-    const isBigInt = isBigNumber && isInt;
+    const isBigNumber =
+      isNumber &&
+      (value > Number.MAX_SAFE_INTEGER || value < Number.MIN_SAFE_INTEGER);
+    const hasSource =
+      context !== undefined && typeof context.source === "string";
+    const isIntSource = hasSource && intRegex.test(context.source);
+    const isBigInt = isBigNumber && isIntSource;
 
-    if (isBigInt) return BigInt(context.source);
+    if (isBigInt) value = BigInt(context.source);
 
-    const hasCustomReviver = typeof reviver === "function";
-
-    if (!hasCustomReviver) return value;
-
-    return reviver(key, value, context);
+    return applyUserReviver(reviver, this, key, value, context);
   });
 };
 
@@ -33419,25 +33549,9 @@ const applyReviverIteratively = (parsed, userReviver) => {
       }
     } else {
       const { parent, key } = node;
-      let value = parent[key];
+      let value = decodeMarkedString(parent[key]);
 
-      if (typeof value === "string") {
-        const isCustomFormatBigInt = customFormat.test(value);
-
-        if (isCustomFormatBigInt) {
-          value = BigInt(value.slice(0, -1));
-        } else {
-          const isNoise = noiseValue.test(value);
-
-          if (isNoise) value = value.slice(0, -1);
-        }
-      }
-
-      const hasUserReviver = typeof userReviver === "function";
-
-      if (hasUserReviver) {
-        value = userReviver.call(parent, key, value);
-      }
+      value = applyUserReviver(userReviver, parent, key, value);
 
       const isDeleted = value === undefined;
 
@@ -33505,7 +33619,8 @@ const serializeBigInts = (text) => {
  * @throws {SyntaxError} If text is not valid JSON.
  */
 const JSONParse = (text, reviver) => {
-  if (!text) return originalParse(text, reviver);
+  // Native JSON.parse coerces non-string input via toString, so delegate to it
+  if (typeof text !== "string" || !text) return originalParse(text, reviver);
 
   try {
     if (isContextSourceSupported()) return JSONParseV2(text, reviver); // Shortcut to a faster (2x) and simpler version
@@ -33513,9 +33628,15 @@ const JSONParse = (text, reviver) => {
     // Find and mark big numbers with "n"
     const serializedData = serializeBigInts(text);
 
-    return originalParse(serializedData, (key, value, context) =>
-      convertMarkedBigIntsReviver(key, value, context, reviver),
-    );
+    return originalParse(serializedData, function (key, value, context) {
+      return convertMarkedBigIntsReviver.call(
+        this,
+        key,
+        value,
+        context,
+        reviver,
+      );
+    });
   } catch (error) {
     if (error instanceof RangeError) {
       const serializedData = serializeBigInts(text);
@@ -33571,7 +33692,7 @@ class RequestError extends Error {
 }
 
 
-;// CONCATENATED MODULE: ./node_modules/.pnpm/@octokit+request@10.0.16/node_modules/@octokit/request/dist-bundle/index.js
+;// CONCATENATED MODULE: ./node_modules/.pnpm/@octokit+request@10.0.19/node_modules/@octokit/request/dist-bundle/index.js
 // pkg/dist-src/index.js
 
 
@@ -33579,7 +33700,7 @@ class RequestError extends Error {
 
 
 // pkg/dist-src/version.js
-var dist_bundle_VERSION = "10.0.16";
+var dist_bundle_VERSION = "10.0.19";
 
 // pkg/dist-src/defaults.js
 var defaults_default = {
@@ -33657,10 +33778,7 @@ async function fetchWrapper(requestOptions) {
   }
   const status = fetchResponse.status;
   const url = fetchResponse.url;
-  const responseHeaders = {};
-  for (const [key, value] of fetchResponse.headers) {
-    responseHeaders[key] = value;
-  }
+  const responseHeaders = Object.fromEntries(fetchResponse.headers);
   const octokitResponse = {
     url,
     status,
@@ -33730,7 +33848,7 @@ async function getResponseData(response) {
   }
 }
 function isJSONResponse(mimetype) {
-  return mimetype.type === "application/json" || mimetype.type === "application/scim+json";
+  return mimetype.type === "application/json" || mimetype.type === "application/graphql-response+json" || mimetype.type === "application/scim+json";
 }
 function toErrorMessage(data) {
   if (typeof data === "string") {
@@ -33742,9 +33860,9 @@ function toErrorMessage(data) {
   if (typeof data === "object" && data !== null && "message" in data) {
     const objectData = data;
     const suffix = "documentation_url" in objectData ? ` - ${objectData.documentation_url}` : "";
-    return Array.isArray(objectData.errors) ? `${objectData.message}: ${objectData.errors.map((v) => JSON.stringify(v)).join(", ")}${suffix}` : `${objectData.message}${suffix}`;
+    return Array.isArray(objectData.errors) ? `${objectData.message}: ${objectData.errors.map((v) => JSONStringify(v)).join(", ")}${suffix}` : `${objectData.message}${suffix}`;
   }
-  return `Unknown error: ${JSON.stringify(data)}`;
+  return `Unknown error: ${JSONStringify(data)}`;
 }
 
 // pkg/dist-src/with-defaults.js
@@ -33778,7 +33896,7 @@ var dist_bundle_request = dist_bundle_withDefaults(dist_bundle_endpoint, default
 /* v8 ignore next -- @preserve */
 /* v8 ignore else -- @preserve */
 
-;// CONCATENATED MODULE: ./node_modules/.pnpm/@octokit+graphql@9.0.5/node_modules/@octokit/graphql/dist-bundle/index.js
+;// CONCATENATED MODULE: ./node_modules/.pnpm/@octokit+graphql@9.0.6/node_modules/@octokit/graphql/dist-bundle/index.js
 // pkg/dist-src/index.js
 
 
